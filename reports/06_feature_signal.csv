@@ -1,0 +1,49 @@
+feature,auc,direction,missing
+failure_type,0.5671019380906726,category,0.0
+sms_delivered,0.5602660594439118,higher = less risk,0.0
+processor_at_due,0.559143039766242,category,0.0
+phone_valid,0.5575202027119572,higher = less risk,0.0
+sms_any_delivered,0.5567064443226956,higher = less risk,0.0
+sms_fail_invalid_number,0.5526511779208328,higher = more risk,0.0
+repayment_method,0.5484830845089713,category,0.0
+pay_attempts,0.5476419326119709,higher = less risk,0.0
+pay_failed,0.5476419326119709,higher = less risk,0.0
+cra_credit_score,0.5472525528966926,higher = less risk,0.1706552236342631
+fail_processor_timeout,0.5351369104688856,higher = less risk,0.0
+employment_status,0.5299199310596722,category,0.0
+due_in_week_before_payday,0.5262996941896024,higher = more risk,0.5692358474995873
+customer_loan_number,0.5225687691183856,higher = less risk,0.0
+days_due_to_payday,0.5221284403669725,higher = less risk,0.5692358474995873
+cra_active_credit_accounts,0.5202298110227854,higher = more risk,0.1706552236342631
+prev_on_time_rate,0.5191053980458112,higher = less risk,0.43868625185674204
+monthly_income_band,0.5185838697895265,category,0.0
+cra_missed_payments_12m,0.5183809881748591,higher = more risk,0.1706552236342631
+payday_known,0.5179607245582797,higher = less risk,0.0
+app_sms_link_click,0.51710638953568,higher = less risk,0.0
+app_view_repayment_screen,0.5170122243528283,higher = more risk,0.0
+fail_do_not_honour,0.514620714057435,higher = less risk,0.0
+tenure_days,0.5138503287220928,higher = less risk,0.0
+acquisition_channel,0.5137519403734648,category,0.0
+prev_rolled,0.5125895995982287,higher = more risk,0.0
+fail_insufficient_funds,0.5124992580924989,higher = more risk,0.0
+cra_total_unsecured_debt_gbp,0.5118500536366508,higher = more risk,0.1706552236342631
+sms_route_b,0.5108993631009451,higher = more risk,0.0
+total_repayable_gbp,0.5102738209377711,higher = more risk,0.0
+principal_amount_gbp,0.510069225676848,higher = more risk,0.0
+fail_auth_error,0.509230927270237,higher = less risk,0.0
+prev_loans,0.5082703853353422,higher = less risk,0.0
+cra_days_since_pull,0.5079403121219355,higher = less risk,0.07410463772899822
+device_os,0.5077259393690362,category,0.0
+prev_missed,0.5070359083230608,higher = more risk,0.0
+cra_thin_file,0.5062852120714058,higher = less risk,0.0
+term_days,0.506131865497877,higher = more risk,0.0
+fee_rate,0.506131865497877,higher = more risk,0.0
+cra_no_pull,0.5054168949458978,higher = less risk,0.0
+cra_enquiries_6m,0.5047595721870786,higher = more risk,0.1706552236342631
+due_day_of_month,0.5041040040177145,higher = less risk,0.0
+cra_ccj_flag,0.5030523065409657,higher = more risk,0.1706552236342631
+sms_sent,0.5020362507419075,higher = less risk,0.0
+sms_opt_in,0.5020362507419075,higher = less risk,0.0
+sms_fail_sender_blocked,0.5017297288042732,higher = less risk,0.0
+due_day_of_week,0.5016683216910925,higher = less risk,0.0
+fail_card_expired,0.5011526389079122,higher = less risk,0.0

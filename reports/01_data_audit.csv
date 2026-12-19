@@ -1,0 +1,20 @@
+table,issue,rows_affected,share_of_table
+loans,Exact duplicate rows,168,0.4%
+loans,Disbursement date written DD/MM/YYYY,1241,2.9%
+loans,Principal stored as text with a £ sign,186,0.4%
+loans,Loan status not in standard case,600,1.4%
+payments,Exact duplicate rows,277,0.6%
+payments,Payment for a test or unknown loan ID,122,0.3%
+payments,Payment status not in standard case,1397,3.0%
+payments,Payment method with trailing spaces,477,1.0%
+payments,Timestamps in UTC (all other files use UK time),46506,100.0%
+customers,Sign-up date written DD/MM/YYYY,1130,6.2%
+customers,Same name and birth year under different IDs,1064,5.8%
+customers,Payday missing,10044,54.7%
+customers,Employment status missing,299,1.6%
+customers,Income band missing,890,4.8%
+credit_reference_pulls,Thin file (no credit score),3865,10.8%
+sms_reminders,Delivery status not in standard case,3569,4.0%
+agent_calls,Agent ID in lower case (a04 instead of A04),235,1.2%
+agent_calls,Call outcome in a different case,130,0.7%
+app_events,Event name in old CamelCase style,3903,5.0%

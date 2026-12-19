@@ -1,0 +1,6 @@
+segment,risk_band,first_action,channel,timing,message (first contact),follow-up
+1. Technical failure,Any,Automatic retry day 1 and day 3,In-app push + WhatsApp,"Day 1, 08:00",Your payment did not go through because of a problem on our side. We will try again tomorrow; nothing for you to do.,Call only if both retries fail
+2. No valid phone number,Any,Ask for a new number,Email + in-app push,Day 1,We could not reach you about your payment. Please check your phone number in the app so we can help.,Agent call once a number is updated
+3. High risk (funds or no payment),High,Supportive call from an experienced agent,Call + WhatsApp,"Day 1-2, 17:00-20:00",We noticed your payment was missed. Is everything OK? We can set up a payment plan that fits your budget.,"Affordability check, payment plan, free debt advice signposting (MoneyHelper)"
+4. Medium risk,Medium,Early reminder call,"WhatsApp day 1, then call","Call by day 2, 17:00-20:00","A quick reminder that your payment is overdue. You can pay in the app, or tell us if a different date suits you.",Offer to move the date to payday if it is near
+5. Low risk,Low,Light-touch reminder,"WhatsApp day 1, call if unpaid","Call by day 3, 17:00-20:00",Just a reminder that your payment is overdue. Tap here to pay or choose a new date.,Most pay after one reminder

@@ -1,0 +1,86 @@
+,coefficient
+processor_at_due_PROC_A,-0.236631556274079
+phone_valid,-0.22178985608024376
+cra_credit_score,-0.12001579502398611
+fail_processor_timeout,-0.09621987515389518
+sms_delivered,-0.08201566574425699
+employment_status_Unemployed,-0.07674907745221737
+monthly_income_band_Unknown,-0.07615098714602342
+pay_failed,-0.07031734053684374
+pay_attempts,-0.07031734053684374
+customer_loan_number,-0.06181027888433044
+employment_status_Employed full-time,-0.051171233492418415
+acquisition_channel_Referral,-0.04727724438708693
+failure_type_technical,-0.0471998789854497
+fail_auth_error,-0.04608743723269057
+prev_missed,-0.04514069948964577
+fail_do_not_honour,-0.035896649006290006
+acquisition_channel_Organic app store,-0.03556095573630123
+prev_on_time_rate,-0.035157904634222276
+sms_fail_sender_blocked,-0.03500403227249563
+employment_status_Unknown,-0.034820660405071126
+app_view_repayment_screen,-0.03410149446538344
+cra_missed_payments_12m,-0.03314606023322136
+repayment_method_Card auto-debit,-0.03292476384777105
+device_os_iOS,-0.03178076347108387
+prev_loans,-0.030870583591226082
+cra_enquiries_6m,-0.028299087494513375
+cra_days_since_pull,-0.02758237979170604
+payday_known,-0.025544592310361165
+due_day_of_month,-0.021165269357678707
+cra_active_credit_accounts,-0.020410330909146398
+missing: prev_on_time_rate,-0.01812397369993332
+"monthly_income_band_£3,000 and over",-0.017163969365269437
+acquisition_channel_Paid social,-0.014981509586327879
+employment_status_Employed part-time,-0.012027576639181418
+missing: cra_ccj_flag,-0.006953318062623984
+missing: cra_credit_score,-0.006953318062623984
+missing: cra_missed_payments_12m,-0.006953318062623984
+missing: cra_total_unsecured_debt_gbp,-0.006953318062623984
+missing: cra_enquiries_6m,-0.006953318062623984
+missing: cra_active_credit_accounts,-0.006953318062623984
+cra_thin_file,-0.006237742617826409
+due_day_of_week,-0.005836000699610436
+missing: cra_days_since_pull,-0.0030103798553627993
+cra_no_pull,-0.0030103798553627993
+sms_opt_in,-0.002660561022064866
+sms_sent,-0.002660561022064866
+fail_card_expired,-0.0020997516056387167
+term_days,-0.0009481220045565964
+fee_rate,-0.0009481220045564379
+failure_type_card,-0.0004443394407665358
+app_app_open,0.0
+app_debit_failed_notification_opened,0.0
+app_tap_pay_now,0.0
+app_payment_error_shown,0.0
+fail_card_declined,0.0
+days_due_to_payday,0.003583217728143205
+"monthly_income_band_£1,000 - £1,999",0.005955794030660166
+cra_total_unsecured_debt_gbp,0.010213230927332236
+repayment_method_In-app card payment,0.014338774595656157
+acquisition_channel_Comparison site,0.014348627807601617
+failure_type_funds,0.01471945457844549
+"monthly_income_band_Under £1,000",0.014824225269576436
+cra_ccj_flag,0.01586941644897828
+tenure_days,0.016594450883251052
+principal_amount_gbp,0.016604082184561917
+repayment_method_Bank transfer,0.01823818427536448
+missing: days_due_to_payday,0.025544592310361165
+missing: due_in_week_before_payday,0.025544592310361165
+device_os_Android,0.03143295849433358
+app_sms_link_click,0.03149389012096812
+failure_type_no attempt,0.032576958871020766
+processor_at_due_None,0.032576958871020766
+employment_status_Student,0.03708622611420192
+prev_rolled,0.0380948482076647
+sms_any_delivered,0.038678461317142275
+total_repayable_gbp,0.04519985495227609
+sms_route_b,0.051436400794798456
+employment_status_Gig / contract,0.05523386640785712
+fail_insufficient_funds,0.06382382514838159
+"monthly_income_band_£2,000 - £2,999",0.07218713223430623
+due_in_week_before_payday,0.07350539538923805
+sms_fail_invalid_number,0.07412411376739088
+employment_status_Self-employed,0.08210065049007917
+acquisition_channel_Partner,0.08312327692536431
+processor_at_due_PROC_B,0.20370679242630813

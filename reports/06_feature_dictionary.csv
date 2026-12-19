@@ -1,0 +1,54 @@
+feature,type,group,description
+principal_amount_gbp,numeric,loan/customer,Amount lent (£)
+term_days,numeric,loan/customer,Loan term in days
+fee_rate,numeric,loan/customer,Interest and fees as a share of principal
+total_repayable_gbp,numeric,loan/customer,Total amount due (£)
+customer_loan_number,numeric,loan/customer,Which of the customer's loans this is (1 = first)
+due_day_of_week,numeric,loan/customer,Weekday of the due date (0 = Monday)
+due_day_of_month,numeric,loan/customer,Day of the month of the due date
+pay_attempts,numeric,pay,Payment attempts by the end of the due date
+pay_failed,numeric,pay,Failed payment attempts by the due date
+fail_insufficient_funds,numeric,fail,Failed attempts: insufficient funds
+fail_do_not_honour,numeric,fail,Failed attempts: do not honour (bank refused)
+fail_processor_timeout,numeric,fail,Failed attempts: processor timeout (technical)
+fail_auth_error,numeric,fail,Failed attempts: authorisation error (technical)
+fail_card_expired,numeric,fail,Failed attempts: card expired
+fail_card_declined,numeric,fail,Failed attempts: card declined
+sms_sent,numeric,sms,Pre-due and due-day reminders sent
+sms_delivered,numeric,sms,Reminders delivered before the due date
+sms_route_b,numeric,sms,Reminders sent through SMS route B
+sms_fail_sender_blocked,numeric,sms,Reminders blocked (sender ID)
+sms_fail_invalid_number,numeric,sms,Reminders failed: invalid number
+app_app_open,numeric,app,App events up to the due date: app open
+app_view_repayment_screen,numeric,app,App events up to the due date: view repayment screen
+app_tap_pay_now,numeric,app,App events up to the due date: tap pay now
+app_payment_error_shown,numeric,app,App events up to the due date: payment error shown
+app_sms_link_click,numeric,app,App events up to the due date: sms link click
+app_debit_failed_notification_opened,numeric,app,App events up to the due date: debit failed notification opened
+sms_any_delivered,numeric,sms,At least one reminder delivered (1/0)
+cra_credit_score,numeric,cra,Credit score at application
+cra_total_unsecured_debt_gbp,numeric,cra,Unsecured debt at application (£)
+cra_active_credit_accounts,numeric,cra,Active credit accounts
+cra_missed_payments_12m,numeric,cra,Missed payments elsewhere in the last 12 months
+cra_enquiries_6m,numeric,cra,Credit searches in the last 6 months
+cra_ccj_flag,numeric,cra,County court judgment on file (1/0)
+cra_thin_file,numeric,cra,"Thin credit file, no score (1/0)"
+cra_no_pull,numeric,cra,No credit pull before the loan (1/0)
+cra_days_since_pull,numeric,cra,Days between the credit pull and the loan
+sms_opt_in,numeric,sms,Agreed to SMS (1/0)
+phone_valid,numeric,loan/customer,Phone number valid (1/0)
+tenure_days,numeric,loan/customer,Days as a customer when the loan started
+payday_known,numeric,loan/customer,Payday recorded (1/0)
+days_due_to_payday,numeric,loan/customer,Days from the due date to the next payday
+due_in_week_before_payday,numeric,loan/customer,Due 1-7 days before payday (1/0)
+prev_loans,numeric,prev,Earlier loans due before this one
+prev_missed,numeric,prev,Earlier loans that missed their due date
+prev_rolled,numeric,prev,"Earlier loans that rolled (30+ days), once known"
+prev_on_time_rate,numeric,prev,Share of earlier loans repaid on time
+repayment_method,categorical,loan/customer,repayment method
+failure_type,categorical,loan/customer,"Reason for the last failed attempt: funds, technical, card, or none"
+processor_at_due,categorical,loan/customer,Payment processor used at the due date
+employment_status,categorical,loan/customer,Employment status
+monthly_income_band,categorical,loan/customer,Monthly income band
+acquisition_channel,categorical,loan/customer,How the customer was acquired
+device_os,categorical,loan/customer,Phone operating system

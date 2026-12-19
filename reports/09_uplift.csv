@@ -1,0 +1,10 @@
+scenario,lever,rolls_avoided_per_year,value_gbp_per_year
+Low,A. Retry technical failures,657.5999999999998,396439.91124161065
+Low,B. Earlier first calls,255.52513414066598,154045.5618897906
+Low,C. WhatsApp on day 1,120.8765759646078,72871.50098327089
+Central,A. Retry technical failures,876.7999999999998,528586.5483221476
+Central,B. Earlier first calls,511.05026828133197,308091.1237795812
+Central,C. WhatsApp on day 1,241.7531519292156,145743.00196654178
+High,A. Retry technical failures,1041.1999999999998,627696.5261325502
+High,B. Earlier first calls,613.2603219375984,369709.3485354975
+High,C. WhatsApp on day 1,362.6297278938234,218614.50294981265

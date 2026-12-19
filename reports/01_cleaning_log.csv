@@ -1,0 +1,20 @@
+table,rule,rows_affected
+loans,Dropped exact duplicate rows,168
+loans,Parsed DD/MM/YYYY disbursement dates as day-first,1235
+loans,Removed £ sign from principal and converted to number,185
+loans,Standardised loan status case (e.g. REPAID -> Repaid),599
+payments,Dropped exact duplicate rows,277
+payments,Dropped payments for test (TEST...) or unknown loan IDs,120
+payments,Standardised payment status case,1385
+payments,Trimmed trailing spaces in payment method,473
+payments,Converted UTC to UK local time (changes the date for late-night payments),22
+customers,Parsed DD/MM/YYYY sign-up dates as day-first,1130
+customers,Flagged records sharing name and birth year (not merged),1064
+customers,"Filled missing employment_status with ""Unknown""",299
+customers,"Filled missing monthly_income_band with ""Unknown""",890
+customers,"Payday left missing, with a payday_known flag (missing is itself informative)",10044
+credit_reference_pulls,"Kept thin-file pulls with a thin_file flag (no score is information, not an error)",3865
+sms_reminders,Standardised delivery status case,3569
+agent_calls,Upper-cased agent IDs (48 IDs -> 24 agents),235
+agent_calls,"Merged ""No Answer"" into ""No answer""",130
+app_events,Renamed old CamelCase event names to the current names,3903

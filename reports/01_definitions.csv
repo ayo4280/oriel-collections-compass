@@ -1,0 +1,12 @@
+term,definition
+Extract date,2026-11-04: all statuses and days past due are as at this date.
+Matured loan,"Due date is before the extract date, so its outcome can be measured."
+On time,Repaid in full on or before the due date.
+Delinquent,Matured and not repaid in full by the due date (1+ days past due).
+Early arrears,1 to 29 days past due.
+Serious arrears,30 to 89 days past due.
+Cured,A delinquent loan repaid in full within 30 days of its due date.
+Roll (model target),A delinquent loan still not repaid in full at 30 days past due. In this data that is effectively a default: no loan unpaid at 30 days was repaid after day 32.
+Default,90+ days past due or written off (Risk definition). Write-off is the Finance view of the same loans.
+Recovery rate,Value repaid after the due date divided by the value that was overdue at the due date.
+Prediction point,"The model scores a loan on the day after a missed due date (1 day past due), using only information available by then."

@@ -1,0 +1,79 @@
+{
+  "model": "Logistic regression",
+  "settings": {
+    "C": 0.01
+  },
+  "trained_on_due_dates": [
+    "2025-10-23",
+    "2026-08-31"
+  ],
+  "inputs": {
+    "numeric": [
+      "principal_amount_gbp",
+      "term_days",
+      "fee_rate",
+      "total_repayable_gbp",
+      "customer_loan_number",
+      "due_day_of_week",
+      "due_day_of_month",
+      "pay_attempts",
+      "pay_failed",
+      "fail_insufficient_funds",
+      "fail_do_not_honour",
+      "fail_processor_timeout",
+      "fail_auth_error",
+      "fail_card_expired",
+      "fail_card_declined",
+      "sms_sent",
+      "sms_delivered",
+      "sms_route_b",
+      "sms_fail_sender_blocked",
+      "sms_fail_invalid_number",
+      "app_app_open",
+      "app_view_repayment_screen",
+      "app_tap_pay_now",
+      "app_payment_error_shown",
+      "app_sms_link_click",
+      "app_debit_failed_notification_opened",
+      "sms_any_delivered",
+      "cra_credit_score",
+      "cra_total_unsecured_debt_gbp",
+      "cra_active_credit_accounts",
+      "cra_missed_payments_12m",
+      "cra_enquiries_6m",
+      "cra_ccj_flag",
+      "cra_thin_file",
+      "cra_no_pull",
+      "cra_days_since_pull",
+      "sms_opt_in",
+      "phone_valid",
+      "tenure_days",
+      "payday_known",
+      "days_due_to_payday",
+      "due_in_week_before_payday",
+      "prev_loans",
+      "prev_missed",
+      "prev_rolled",
+      "prev_on_time_rate"
+    ],
+    "categorical": [
+      "repayment_method",
+      "failure_type",
+      "processor_at_due",
+      "employment_status",
+      "monthly_income_band",
+      "acquisition_channel",
+      "device_os"
+    ]
+  },
+  "band_cutoffs": {
+    "high": 0.4379073808868475,
+    "low": 0.3463975572377967
+  },
+  "test": {
+    "AUC": 0.6598243553989922,
+    "Capture at 25%": 0.3592592592592593,
+    "Brier": 0.22518588068585638
+  },
+  "psi_test_vs_train": 0.020261893044820116
+}

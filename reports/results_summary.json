@@ -1,0 +1,2117 @@
+{
+ "baseline": [
+  {
+   "due_quarter": "2025Q4",
+   "loans": 2693,
+   "on_time_rate": 0.915,
+   "delinquent": 229,
+   "rolled": 79,
+   "value_due_gbp": 1297144.25,
+   "roll_rate_of_delinquent": 0.345
+  },
+  {
+   "due_quarter": "2026Q1",
+   "loans": 7429,
+   "on_time_rate": 0.9099,
+   "delinquent": 669,
+   "rolled": 234,
+   "value_due_gbp": 3839792.2,
+   "roll_rate_of_delinquent": 0.3498
+  },
+  {
+   "due_quarter": "2026Q2",
+   "loans": 11360,
+   "on_time_rate": 0.85,
+   "delinquent": 1704,
+   "rolled": 657,
+   "value_due_gbp": 5939104.35,
+   "roll_rate_of_delinquent": 0.3856
+  },
+  {
+   "due_quarter": "2026Q3",
+   "loans": 15230,
+   "on_time_rate": 0.79,
+   "delinquent": 3198,
+   "rolled": 1318,
+   "value_due_gbp": 8220819.65,
+   "roll_rate_of_delinquent": 0.4121
+  }
+ ],
+ "borrower_quality": [
+  {
+   "dq": "2025Q4",
+   "loans": 5335,
+   "avg_score": 564.555,
+   "low_score_share": 0.116
+  },
+  {
+   "dq": "2026Q1",
+   "loans": 8347,
+   "avg_score": 563.273,
+   "low_score_share": 0.117
+  },
+  {
+   "dq": "2026Q2",
+   "loans": 13536,
+   "avg_score": 564.981,
+   "low_score_share": 0.114
+  },
+  {
+   "dq": "2026Q3",
+   "loans": 14782,
+   "avg_score": 566.774,
+   "low_score_share": 0.116
+  }
+ ],
+ "ontime_by_score": [
+  {
+   "band": "Lowest quarter",
+   "2025Q4": 0.8444,
+   "2026Q1": 0.8517,
+   "2026Q2": 0.804,
+   "2026Q3": 0.7137
+  },
+  {
+   "band": "Second",
+   "2025Q4": 0.9121,
+   "2026Q1": 0.9053,
+   "2026Q2": 0.8242,
+   "2026Q3": 0.7764
+  },
+  {
+   "band": "Third",
+   "2025Q4": 0.9415,
+   "2026Q1": 0.9335,
+   "2026Q2": 0.8771,
+   "2026Q3": 0.8142
+  },
+  {
+   "band": "Highest quarter",
+   "2025Q4": 0.9641,
+   "2026Q1": 0.9544,
+   "2026Q2": 0.9,
+   "2026Q3": 0.8482
+  }
+ ],
+ "autodebit_by_processor": [
+  {
+   "dueq": "2025Q4",
+   "processor": "PROC_A",
+   "mean": 0.9187,
+   "size": 1648
+  },
+  {
+   "dueq": "2026Q1",
+   "processor": "PROC_A",
+   "mean": 0.914,
+   "size": 4581
+  },
+  {
+   "dueq": "2026Q2",
+   "processor": "PROC_A",
+   "mean": 0.9264,
+   "size": 2228
+  },
+  {
+   "dueq": "2026Q2",
+   "processor": "PROC_B",
+   "mean": 0.7793,
+   "size": 4881
+  },
+  {
+   "dueq": "2026Q3",
+   "processor": "PROC_B",
+   "mean": 0.7688,
+   "size": 9600
+  }
+ ],
+ "ontime_by_method": [
+  {
+   "repayment_method": "Bank transfer",
+   "2025Q4": 0.9233,
+   "2026Q1": 0.9012,
+   "2026Q2": 0.9046,
+   "2026Q3": 0.8273
+  },
+  {
+   "repayment_method": "Card auto-debit",
+   "2025Q4": 0.9187,
+   "2026Q1": 0.914,
+   "2026Q2": 0.8254,
+   "2026Q3": 0.7688
+  },
+  {
+   "repayment_method": "In-app card payment",
+   "2025Q4": 0.9002,
+   "2026Q1": 0.9048,
+   "2026Q2": 0.8828,
+   "2026Q3": 0.8257
+  }
+ ],
+ "decomposition": {
+  "on_time_q1": 0.9099475030286714,
+  "on_time_q3": 0.7900196979645436,
+  "drop_pts": 11.992780506412782,
+  "auto_debit_share_q3": 0.6303348653972423,
+  "auto_debit_ontime_q1": 0.9139925780397293,
+  "auto_debit_ontime_q3": 0.76875,
+  "gain_if_autodebit_back_pts": 9.155146087862121,
+  "manual_ontime_q1": 0.9034410112359551,
+  "manual_ontime_q3": 0.8262877442273535,
+  "gain_if_manual_back_pts": 2.8520872833777213,
+  "q3_with_q1_borrower_mix": 0.7872498231807791,
+  "mix_effect_pts": -0.2769874783764559
+ },
+ "sms_route": [
+  {
+   "month": "2025-10",
+   "route_a_delivered": 0.9178,
+   "route_b_delivered": NaN,
+   "route_b_share": 0.0
+  },
+  {
+   "month": "2025-11",
+   "route_a_delivered": 0.9251,
+   "route_b_delivered": NaN,
+   "route_b_share": 0.0
+  },
+  {
+   "month": "2025-12",
+   "route_a_delivered": 0.9012,
+   "route_b_delivered": NaN,
+   "route_b_share": 0.0
+  },
+  {
+   "month": "2026-01",
+   "route_a_delivered": 0.9169,
+   "route_b_delivered": NaN,
+   "route_b_share": 0.0
+  },
+  {
+   "month": "2026-02",
+   "route_a_delivered": 0.8994,
+   "route_b_delivered": NaN,
+   "route_b_share": 0.0
+  },
+  {
+   "month": "2026-03",
+   "route_a_delivered": 0.9121,
+   "route_b_delivered": NaN,
+   "route_b_share": 0.0
+  },
+  {
+   "month": "2026-04",
+   "route_a_delivered": 0.9072,
+   "route_b_delivered": NaN,
+   "route_b_share": 0.0
+  },
+  {
+   "month": "2026-05",
+   "route_a_delivered": 0.908,
+   "route_b_delivered": NaN,
+   "route_b_share": 0.0
+  },
+  {
+   "month": "2026-06",
+   "route_a_delivered": 0.9017,
+   "route_b_delivered": 0.2388,
+   "route_b_share": 0.4718
+  },
+  {
+   "month": "2026-07",
+   "route_a_delivered": 0.9128,
+   "route_b_delivered": 0.2329,
+   "route_b_share": 0.4846
+  },
+  {
+   "month": "2026-08",
+   "route_a_delivered": 0.9099,
+   "route_b_delivered": 0.2399,
+   "route_b_share": 0.506
+  },
+  {
+   "month": "2026-09",
+   "route_a_delivered": 0.9027,
+   "route_b_delivered": 0.23,
+   "route_b_share": 0.4913
+  },
+  {
+   "month": "2026-10",
+   "route_a_delivered": 0.9028,
+   "route_b_delivered": 0.2361,
+   "route_b_share": 0.4873
+  },
+  {
+   "month": "2026-11",
+   "route_a_delivered": 0.8777,
+   "route_b_delivered": 0.2481,
+   "route_b_share": 0.5336
+  }
+ ],
+ "payment_fail_by_processor": [
+  {
+   "month": "2025-10",
+   "processor": "FPS",
+   "fail_rate": 0.0
+  },
+  {
+   "month": "2025-10",
+   "processor": "PROC_A",
+   "fail_rate": 0.0709
+  },
+  {
+   "month": "2025-11",
+   "processor": "FPS",
+   "fail_rate": 0.0
+  },
+  {
+   "month": "2025-11",
+   "processor": "PROC_A",
+   "fail_rate": 0.1198
+  },
+  {
+   "month": "2025-12",
+   "processor": "FPS",
+   "fail_rate": 0.0
+  },
+  {
+   "month": "2025-12",
+   "processor": "PROC_A",
+   "fail_rate": 0.1453
+  },
+  {
+   "month": "2026-01",
+   "processor": "FPS",
+   "fail_rate": 0.0
+  },
+  {
+   "month": "2026-01",
+   "processor": "PROC_A",
+   "fail_rate": 0.1333
+  },
+  {
+   "month": "2026-02",
+   "processor": "FPS",
+   "fail_rate": 0.0
+  },
+  {
+   "month": "2026-02",
+   "processor": "PROC_A",
+   "fail_rate": 0.1319
+  },
+  {
+   "month": "2026-03",
+   "processor": "FPS",
+   "fail_rate": 0.0
+  },
+  {
+   "month": "2026-03",
+   "processor": "PROC_A",
+   "fail_rate": 0.1396
+  },
+  {
+   "month": "2026-04",
+   "processor": "FPS",
+   "fail_rate": 0.0
+  },
+  {
+   "month": "2026-04",
+   "processor": "PROC_A",
+   "fail_rate": 0.122
+  },
+  {
+   "month": "2026-05",
+   "processor": "FPS",
+   "fail_rate": 0.0
+  },
+  {
+   "month": "2026-05",
+   "processor": "PROC_A",
+   "fail_rate": 0.0827
+  },
+  {
+   "month": "2026-05",
+   "processor": "PROC_B",
+   "fail_rate": 0.1861
+  },
+  {
+   "month": "2026-06",
+   "processor": "FPS",
+   "fail_rate": 0.0
+  },
+  {
+   "month": "2026-06",
+   "processor": "PROC_B",
+   "fail_rate": 0.1751
+  },
+  {
+   "month": "2026-07",
+   "processor": "FPS",
+   "fail_rate": 0.0
+  },
+  {
+   "month": "2026-07",
+   "processor": "PROC_B",
+   "fail_rate": 0.1783
+  },
+  {
+   "month": "2026-08",
+   "processor": "FPS",
+   "fail_rate": 0.0
+  },
+  {
+   "month": "2026-08",
+   "processor": "PROC_B",
+   "fail_rate": 0.1821
+  },
+  {
+   "month": "2026-09",
+   "processor": "FPS",
+   "fail_rate": 0.0
+  },
+  {
+   "month": "2026-09",
+   "processor": "PROC_B",
+   "fail_rate": 0.1941
+  },
+  {
+   "month": "2026-10",
+   "processor": "FPS",
+   "fail_rate": 0.0
+  },
+  {
+   "month": "2026-10",
+   "processor": "PROC_B",
+   "fail_rate": 0.1898
+  },
+  {
+   "month": "2026-11",
+   "processor": "FPS",
+   "fail_rate": 0.0
+  },
+  {
+   "month": "2026-11",
+   "processor": "PROC_B",
+   "fail_rate": 0.1803
+  }
+ ],
+ "test_results": [
+  {
+   "method": "Logistic regression",
+   "AUC": 0.6598,
+   "PR-AUC": 0.5898,
+   "Capture at 25%": 0.3593,
+   "Brier": 0.2252,
+   "AUC 95% low": 0.6287,
+   "AUC 95% high": 0.6917
+  },
+  {
+   "method": "Gradient boosting",
+   "AUC": 0.6522,
+   "PR-AUC": 0.5723,
+   "Capture at 25%": 0.3537,
+   "Brier": 0.2259,
+   "AUC 95% low": 0.6218,
+   "AUC 95% high": 0.6812
+  },
+  {
+   "method": "Random forest",
+   "AUC": 0.6497,
+   "PR-AUC": 0.5712,
+   "Capture at 25%": 0.3537,
+   "Brier": 0.2265,
+   "AUC 95% low": 0.6201,
+   "AUC 95% high": 0.6802
+  },
+  {
+   "method": "Credit score rule",
+   "AUC": 0.5534,
+   "PR-AUC": 0.4711,
+   "Capture at 25%": 0.3056,
+   "Brier": NaN,
+   "AUC 95% low": 0.5221,
+   "AUC 95% high": 0.5856
+  },
+  {
+   "method": "Largest balance first",
+   "AUC": 0.5183,
+   "PR-AUC": 0.4512,
+   "Capture at 25%": 0.2778,
+   "Brier": NaN,
+   "AUC 95% low": 0.4862,
+   "AUC 95% high": 0.5487
+  },
+  {
+   "method": "Alphabetical (today)",
+   "AUC": 0.4008,
+   "PR-AUC": 0.3546,
+   "Capture at 25%": 0.1926,
+   "Brier": NaN,
+   "AUC 95% low": 0.3678,
+   "AUC 95% high": 0.4326
+  }
+ ],
+ "final_model": {
+  "model": "Logistic regression",
+  "C": 0.01,
+  "inputs": {
+   "numeric": [
+    "principal_amount_gbp",
+    "term_days",
+    "fee_rate",
+    "total_repayable_gbp",
+    "customer_loan_number",
+    "due_day_of_week",
+    "due_day_of_month",
+    "pay_attempts",
+    "pay_failed",
+    "fail_insufficient_funds",
+    "fail_do_not_honour",
+    "fail_processor_timeout",
+    "fail_auth_error",
+    "fail_card_expired",
+    "fail_card_declined",
+    "sms_sent",
+    "sms_delivered",
+    "sms_route_b",
+    "sms_fail_sender_blocked",
+    "sms_fail_invalid_number",
+    "app_app_open",
+    "app_view_repayment_screen",
+    "app_tap_pay_now",
+    "app_payment_error_shown",
+    "app_sms_link_click",
+    "app_debit_failed_notification_opened",
+    "sms_any_delivered",
+    "cra_credit_score",
+    "cra_total_unsecured_debt_gbp",
+    "cra_active_credit_accounts",
+    "cra_missed_payments_12m",
+    "cra_enquiries_6m",
+    "cra_ccj_flag",
+    "cra_thin_file",
+    "cra_no_pull",
+    "cra_days_since_pull",
+    "sms_opt_in",
+    "phone_valid",
+    "tenure_days",
+    "payday_known",
+    "days_due_to_payday",
+    "due_in_week_before_payday",
+    "prev_loans",
+    "prev_missed",
+    "prev_rolled",
+    "prev_on_time_rate"
+   ],
+   "categorical": [
+    "repayment_method",
+    "failure_type",
+    "processor_at_due",
+    "acquisition_channel",
+    "device_os"
+   ]
+  },
+  "removed_for_fairness": [
+   "employment_status",
+   "monthly_income_band"
+  ],
+  "band_cutoffs": {
+   "high": 0.43634921561755946,
+   "low": 0.34772692900972485
+  },
+  "test": {
+   "AUC": 0.6570869416311953,
+   "Capture at 25%": 0.3537037037037037
+  }
+ },
+ "bands_test": [
+  {
+   "risk_band": "High",
+   "loans": 350,
+   "roll_rate": 0.5886
+  },
+  {
+   "risk_band": "Low",
+   "loans": 454,
+   "roll_rate": 0.2819
+  },
+  {
+   "risk_band": "Medium",
+   "loans": 493,
+   "roll_rate": 0.4178
+  }
+ ],
+ "gains": [
+  {
+   "share": 0.0,
+   "found": 0.0
+  },
+  {
+   "share": 0.05,
+   "found": 0.09074074074074075
+  },
+  {
+   "share": 0.1,
+   "found": 0.17407407407407408
+  },
+  {
+   "share": 0.15,
+   "found": 0.23333333333333334
+  },
+  {
+   "share": 0.2,
+   "found": 0.3055555555555556
+  },
+  {
+   "share": 0.25,
+   "found": 0.3537037037037037
+  },
+  {
+   "share": 0.3,
+   "found": 0.4203703703703704
+  },
+  {
+   "share": 0.35,
+   "found": 0.4888888888888889
+  },
+  {
+   "share": 0.4,
+   "found": 0.5351851851851852
+  },
+  {
+   "share": 0.45,
+   "found": 0.5796296296296296
+  },
+  {
+   "share": 0.5,
+   "found": 0.6259259259259259
+  },
+  {
+   "share": 0.55,
+   "found": 0.674074074074074
+  },
+  {
+   "share": 0.6,
+   "found": 0.7240740740740741
+  },
+  {
+   "share": 0.65,
+   "found": 0.762962962962963
+  },
+  {
+   "share": 0.7,
+   "found": 0.8
+  },
+  {
+   "share": 0.75,
+   "found": 0.8425925925925926
+  },
+  {
+   "share": 0.8,
+   "found": 0.8814814814814815
+  },
+  {
+   "share": 0.85,
+   "found": 0.912962962962963
+  },
+  {
+   "share": 0.9,
+   "found": 0.95
+  },
+  {
+   "share": 0.95,
+   "found": 0.9740740740740741
+  },
+  {
+   "share": 1.0,
+   "found": 1.0
+  }
+ ],
+ "gains_alpha": [
+  {
+   "share": 0.0,
+   "found": 0.0
+  },
+  {
+   "share": 0.05,
+   "found": 0.03148148148148148
+  },
+  {
+   "share": 0.1,
+   "found": 0.07222222222222222
+  },
+  {
+   "share": 0.15,
+   "found": 0.11481481481481481
+  },
+  {
+   "share": 0.2,
+   "found": 0.1574074074074074
+  },
+  {
+   "share": 0.25,
+   "found": 0.1925925925925926
+  },
+  {
+   "share": 0.3,
+   "found": 0.2351851851851852
+  },
+  {
+   "share": 0.35,
+   "found": 0.2722222222222222
+  },
+  {
+   "share": 0.4,
+   "found": 0.31851851851851853
+  },
+  {
+   "share": 0.45,
+   "found": 0.3592592592592593
+  },
+  {
+   "share": 0.5,
+   "found": 0.4148148148148148
+  },
+  {
+   "share": 0.55,
+   "found": 0.45925925925925926
+  },
+  {
+   "share": 0.6,
+   "found": 0.512962962962963
+  },
+  {
+   "share": 0.65,
+   "found": 0.575925925925926
+  },
+  {
+   "share": 0.7,
+   "found": 0.6277777777777778
+  },
+  {
+   "share": 0.75,
+   "found": 0.6666666666666666
+  },
+  {
+   "share": 0.8,
+   "found": 0.7351851851851852
+  },
+  {
+   "share": 0.85,
+   "found": 0.8
+  },
+  {
+   "share": 0.9,
+   "found": 0.8666666666666667
+  },
+  {
+   "share": 0.95,
+   "found": 0.924074074074074
+  },
+  {
+   "share": 1.0,
+   "found": 1.0
+  }
+ ],
+ "coefficients": [
+  {
+   "Unnamed: 0": "processor_at_due_PROC_A",
+   "coefficient": -0.2366
+  },
+  {
+   "Unnamed: 0": "phone_valid",
+   "coefficient": -0.2218
+  },
+  {
+   "Unnamed: 0": "cra_credit_score",
+   "coefficient": -0.12
+  },
+  {
+   "Unnamed: 0": "fail_processor_timeout",
+   "coefficient": -0.0962
+  },
+  {
+   "Unnamed: 0": "sms_delivered",
+   "coefficient": -0.082
+  },
+  {
+   "Unnamed: 0": "employment_status_Unemployed",
+   "coefficient": -0.0767
+  },
+  {
+   "Unnamed: 0": "monthly_income_band_Unknown",
+   "coefficient": -0.0762
+  },
+  {
+   "Unnamed: 0": "pay_failed",
+   "coefficient": -0.0703
+  },
+  {
+   "Unnamed: 0": "pay_attempts",
+   "coefficient": -0.0703
+  },
+  {
+   "Unnamed: 0": "customer_loan_number",
+   "coefficient": -0.0618
+  },
+  {
+   "Unnamed: 0": "employment_status_Employed full-time",
+   "coefficient": -0.0512
+  },
+  {
+   "Unnamed: 0": "acquisition_channel_Referral",
+   "coefficient": -0.0473
+  },
+  {
+   "Unnamed: 0": "failure_type_technical",
+   "coefficient": -0.0472
+  },
+  {
+   "Unnamed: 0": "fail_auth_error",
+   "coefficient": -0.0461
+  },
+  {
+   "Unnamed: 0": "prev_missed",
+   "coefficient": -0.0451
+  },
+  {
+   "Unnamed: 0": "fail_do_not_honour",
+   "coefficient": -0.0359
+  },
+  {
+   "Unnamed: 0": "acquisition_channel_Organic app store",
+   "coefficient": -0.0356
+  },
+  {
+   "Unnamed: 0": "prev_on_time_rate",
+   "coefficient": -0.0352
+  },
+  {
+   "Unnamed: 0": "sms_fail_sender_blocked",
+   "coefficient": -0.035
+  },
+  {
+   "Unnamed: 0": "employment_status_Unknown",
+   "coefficient": -0.0348
+  },
+  {
+   "Unnamed: 0": "app_view_repayment_screen",
+   "coefficient": -0.0341
+  },
+  {
+   "Unnamed: 0": "cra_missed_payments_12m",
+   "coefficient": -0.0331
+  },
+  {
+   "Unnamed: 0": "repayment_method_Card auto-debit",
+   "coefficient": -0.0329
+  },
+  {
+   "Unnamed: 0": "device_os_iOS",
+   "coefficient": -0.0318
+  },
+  {
+   "Unnamed: 0": "prev_loans",
+   "coefficient": -0.0309
+  },
+  {
+   "Unnamed: 0": "cra_enquiries_6m",
+   "coefficient": -0.0283
+  },
+  {
+   "Unnamed: 0": "cra_days_since_pull",
+   "coefficient": -0.0276
+  },
+  {
+   "Unnamed: 0": "payday_known",
+   "coefficient": -0.0255
+  },
+  {
+   "Unnamed: 0": "due_day_of_month",
+   "coefficient": -0.0212
+  },
+  {
+   "Unnamed: 0": "cra_active_credit_accounts",
+   "coefficient": -0.0204
+  },
+  {
+   "Unnamed: 0": "missing: prev_on_time_rate",
+   "coefficient": -0.0181
+  },
+  {
+   "Unnamed: 0": "monthly_income_band_\u00a33,000 and over",
+   "coefficient": -0.0172
+  },
+  {
+   "Unnamed: 0": "acquisition_channel_Paid social",
+   "coefficient": -0.015
+  },
+  {
+   "Unnamed: 0": "employment_status_Employed part-time",
+   "coefficient": -0.012
+  },
+  {
+   "Unnamed: 0": "missing: cra_ccj_flag",
+   "coefficient": -0.007
+  },
+  {
+   "Unnamed: 0": "missing: cra_credit_score",
+   "coefficient": -0.007
+  },
+  {
+   "Unnamed: 0": "missing: cra_missed_payments_12m",
+   "coefficient": -0.007
+  },
+  {
+   "Unnamed: 0": "missing: cra_total_unsecured_debt_gbp",
+   "coefficient": -0.007
+  },
+  {
+   "Unnamed: 0": "missing: cra_enquiries_6m",
+   "coefficient": -0.007
+  },
+  {
+   "Unnamed: 0": "missing: cra_active_credit_accounts",
+   "coefficient": -0.007
+  },
+  {
+   "Unnamed: 0": "cra_thin_file",
+   "coefficient": -0.0062
+  },
+  {
+   "Unnamed: 0": "due_day_of_week",
+   "coefficient": -0.0058
+  },
+  {
+   "Unnamed: 0": "missing: cra_days_since_pull",
+   "coefficient": -0.003
+  },
+  {
+   "Unnamed: 0": "cra_no_pull",
+   "coefficient": -0.003
+  },
+  {
+   "Unnamed: 0": "sms_opt_in",
+   "coefficient": -0.0027
+  },
+  {
+   "Unnamed: 0": "sms_sent",
+   "coefficient": -0.0027
+  },
+  {
+   "Unnamed: 0": "fail_card_expired",
+   "coefficient": -0.0021
+  },
+  {
+   "Unnamed: 0": "term_days",
+   "coefficient": -0.0009
+  },
+  {
+   "Unnamed: 0": "fee_rate",
+   "coefficient": -0.0009
+  },
+  {
+   "Unnamed: 0": "failure_type_card",
+   "coefficient": -0.0004
+  },
+  {
+   "Unnamed: 0": "app_app_open",
+   "coefficient": 0.0
+  },
+  {
+   "Unnamed: 0": "app_debit_failed_notification_opened",
+   "coefficient": 0.0
+  },
+  {
+   "Unnamed: 0": "app_tap_pay_now",
+   "coefficient": 0.0
+  },
+  {
+   "Unnamed: 0": "app_payment_error_shown",
+   "coefficient": 0.0
+  },
+  {
+   "Unnamed: 0": "fail_card_declined",
+   "coefficient": 0.0
+  },
+  {
+   "Unnamed: 0": "days_due_to_payday",
+   "coefficient": 0.0036
+  },
+  {
+   "Unnamed: 0": "monthly_income_band_\u00a31,000 - \u00a31,999",
+   "coefficient": 0.006
+  },
+  {
+   "Unnamed: 0": "cra_total_unsecured_debt_gbp",
+   "coefficient": 0.0102
+  },
+  {
+   "Unnamed: 0": "repayment_method_In-app card payment",
+   "coefficient": 0.0143
+  },
+  {
+   "Unnamed: 0": "acquisition_channel_Comparison site",
+   "coefficient": 0.0143
+  },
+  {
+   "Unnamed: 0": "failure_type_funds",
+   "coefficient": 0.0147
+  },
+  {
+   "Unnamed: 0": "monthly_income_band_Under \u00a31,000",
+   "coefficient": 0.0148
+  },
+  {
+   "Unnamed: 0": "cra_ccj_flag",
+   "coefficient": 0.0159
+  },
+  {
+   "Unnamed: 0": "tenure_days",
+   "coefficient": 0.0166
+  },
+  {
+   "Unnamed: 0": "principal_amount_gbp",
+   "coefficient": 0.0166
+  },
+  {
+   "Unnamed: 0": "repayment_method_Bank transfer",
+   "coefficient": 0.0182
+  },
+  {
+   "Unnamed: 0": "missing: days_due_to_payday",
+   "coefficient": 0.0255
+  },
+  {
+   "Unnamed: 0": "missing: due_in_week_before_payday",
+   "coefficient": 0.0255
+  },
+  {
+   "Unnamed: 0": "device_os_Android",
+   "coefficient": 0.0314
+  },
+  {
+   "Unnamed: 0": "app_sms_link_click",
+   "coefficient": 0.0315
+  },
+  {
+   "Unnamed: 0": "failure_type_no attempt",
+   "coefficient": 0.0326
+  },
+  {
+   "Unnamed: 0": "processor_at_due_None",
+   "coefficient": 0.0326
+  },
+  {
+   "Unnamed: 0": "employment_status_Student",
+   "coefficient": 0.0371
+  },
+  {
+   "Unnamed: 0": "prev_rolled",
+   "coefficient": 0.0381
+  },
+  {
+   "Unnamed: 0": "sms_any_delivered",
+   "coefficient": 0.0387
+  },
+  {
+   "Unnamed: 0": "total_repayable_gbp",
+   "coefficient": 0.0452
+  },
+  {
+   "Unnamed: 0": "sms_route_b",
+   "coefficient": 0.0514
+  },
+  {
+   "Unnamed: 0": "employment_status_Gig / contract",
+   "coefficient": 0.0552
+  },
+  {
+   "Unnamed: 0": "fail_insufficient_funds",
+   "coefficient": 0.0638
+  },
+  {
+   "Unnamed: 0": "monthly_income_band_\u00a32,000 - \u00a32,999",
+   "coefficient": 0.0722
+  },
+  {
+   "Unnamed: 0": "due_in_week_before_payday",
+   "coefficient": 0.0735
+  },
+  {
+   "Unnamed: 0": "sms_fail_invalid_number",
+   "coefficient": 0.0741
+  },
+  {
+   "Unnamed: 0": "employment_status_Self-employed",
+   "coefficient": 0.0821
+  },
+  {
+   "Unnamed: 0": "acquisition_channel_Partner",
+   "coefficient": 0.0831
+  },
+  {
+   "Unnamed: 0": "processor_at_due_PROC_B",
+   "coefficient": 0.2037
+  }
+ ],
+ "signal": [
+  {
+   "feature": "failure_type",
+   "auc": 0.5671,
+   "direction": "category",
+   "missing": 0.0
+  },
+  {
+   "feature": "sms_delivered",
+   "auc": 0.5603,
+   "direction": "higher = less risk",
+   "missing": 0.0
+  },
+  {
+   "feature": "processor_at_due",
+   "auc": 0.5591,
+   "direction": "category",
+   "missing": 0.0
+  },
+  {
+   "feature": "phone_valid",
+   "auc": 0.5575,
+   "direction": "higher = less risk",
+   "missing": 0.0
+  },
+  {
+   "feature": "sms_any_delivered",
+   "auc": 0.5567,
+   "direction": "higher = less risk",
+   "missing": 0.0
+  },
+  {
+   "feature": "sms_fail_invalid_number",
+   "auc": 0.5527,
+   "direction": "higher = more risk",
+   "missing": 0.0
+  },
+  {
+   "feature": "repayment_method",
+   "auc": 0.5485,
+   "direction": "category",
+   "missing": 0.0
+  },
+  {
+   "feature": "pay_attempts",
+   "auc": 0.5476,
+   "direction": "higher = less risk",
+   "missing": 0.0
+  },
+  {
+   "feature": "pay_failed",
+   "auc": 0.5476,
+   "direction": "higher = less risk",
+   "missing": 0.0
+  },
+  {
+   "feature": "cra_credit_score",
+   "auc": 0.5473,
+   "direction": "higher = less risk",
+   "missing": 0.1707
+  },
+  {
+   "feature": "fail_processor_timeout",
+   "auc": 0.5351,
+   "direction": "higher = less risk",
+   "missing": 0.0
+  },
+  {
+   "feature": "employment_status",
+   "auc": 0.5299,
+   "direction": "category",
+   "missing": 0.0
+  }
+ ],
+ "fairness": [
+  {
+   "group": "age_band",
+   "value": "18-24",
+   "loans": 1093,
+   "actual_roll": 0.3888,
+   "predicted_roll": 0.3787,
+   "gap_vs_overall": 0.0105,
+   "gap_ci": 0.0289,
+   "auc": 0.6293,
+   "high_rate": 0.2379,
+   "tpr": 0.3341,
+   "fpr": 0.1766,
+   "tpr_ratio": 0.9834,
+   "fpr_ratio": 0.9277,
+   "flag": ""
+  },
+  {
+   "group": "age_band",
+   "value": "25-34",
+   "loans": 1864,
+   "actual_roll": 0.3884,
+   "predicted_roll": 0.3815,
+   "gap_vs_overall": 0.0137,
+   "gap_ci": 0.0221,
+   "auc": 0.608,
+   "high_rate": 0.2591,
+   "tpr": 0.355,
+   "fpr": 0.1982,
+   "tpr_ratio": 1.0447,
+   "fpr_ratio": 1.0412,
+   "flag": ""
+  },
+  {
+   "group": "age_band",
+   "value": "35-44",
+   "loans": 1799,
+   "actual_roll": 0.4069,
+   "predicted_roll": 0.377,
+   "gap_vs_overall": -0.0093,
+   "gap_ci": 0.0227,
+   "auc": 0.6255,
+   "high_rate": 0.2524,
+   "tpr": 0.3402,
+   "fpr": 0.1921,
+   "tpr_ratio": 1.0012,
+   "fpr_ratio": 1.0091,
+   "flag": ""
+  },
+  {
+   "group": "age_band",
+   "value": "45-54",
+   "loans": 607,
+   "actual_roll": 0.4135,
+   "predicted_roll": 0.3755,
+   "gap_vs_overall": -0.0174,
+   "gap_ci": 0.0392,
+   "auc": 0.6222,
+   "high_rate": 0.2372,
+   "tpr": 0.3108,
+   "fpr": 0.1854,
+   "tpr_ratio": 0.9146,
+   "fpr_ratio": 0.9737,
+   "flag": ""
+  },
+  {
+   "group": "age_band",
+   "value": "55+",
+   "loans": 84,
+   "actual_roll": 0.5119,
+   "predicted_roll": 0.3737,
+   "gap_vs_overall": -0.1176,
+   "gap_ci": 0.1069,
+   "auc": 0.5718,
+   "high_rate": 0.25,
+   "tpr": 0.3023,
+   "fpr": 0.1951,
+   "tpr_ratio": 0.8898,
+   "fpr_ratio": 1.0248,
+   "flag": "under-predicted (small group)"
+  },
+  {
+   "group": "region",
+   "value": "East Midlands",
+   "loans": 358,
+   "actual_roll": 0.3715,
+   "predicted_roll": 0.3723,
+   "gap_vs_overall": 0.0215,
+   "gap_ci": 0.0501,
+   "auc": 0.5871,
+   "high_rate": 0.2151,
+   "tpr": 0.2632,
+   "fpr": 0.1867,
+   "tpr_ratio": 0.7745,
+   "fpr_ratio": 0.9804,
+   "flag": "fewer rollers flagged"
+  },
+  {
+   "group": "region",
+   "value": "East of England",
+   "loans": 310,
+   "actual_roll": 0.3839,
+   "predicted_roll": 0.3799,
+   "gap_vs_overall": 0.0167,
+   "gap_ci": 0.0541,
+   "auc": 0.6225,
+   "high_rate": 0.2613,
+   "tpr": 0.3697,
+   "fpr": 0.1937,
+   "tpr_ratio": 1.0882,
+   "fpr_ratio": 1.0174,
+   "flag": ""
+  },
+  {
+   "group": "region",
+   "value": "London",
+   "loans": 855,
+   "actual_roll": 0.3825,
+   "predicted_roll": 0.3746,
+   "gap_vs_overall": 0.0128,
+   "gap_ci": 0.0326,
+   "auc": 0.6251,
+   "high_rate": 0.2386,
+   "tpr": 0.3394,
+   "fpr": 0.1761,
+   "tpr_ratio": 0.9991,
+   "fpr_ratio": 0.9251,
+   "flag": ""
+  },
+  {
+   "group": "region",
+   "value": "North East",
+   "loans": 228,
+   "actual_roll": 0.3947,
+   "predicted_roll": 0.3732,
+   "gap_vs_overall": -0.0009,
+   "gap_ci": 0.0634,
+   "auc": 0.6598,
+   "high_rate": 0.2325,
+   "tpr": 0.4,
+   "fpr": 0.1232,
+   "tpr_ratio": 1.1773,
+   "fpr_ratio": 0.647,
+   "flag": ""
+  },
+  {
+   "group": "region",
+   "value": "North West",
+   "loans": 730,
+   "actual_roll": 0.4205,
+   "predicted_roll": 0.3799,
+   "gap_vs_overall": -0.02,
+   "gap_ci": 0.0358,
+   "auc": 0.6159,
+   "high_rate": 0.2575,
+   "tpr": 0.3225,
+   "fpr": 0.2104,
+   "tpr_ratio": 0.9491,
+   "fpr_ratio": 1.105,
+   "flag": ""
+  },
+  {
+   "group": "region",
+   "value": "Northern Ireland",
+   "loans": 299,
+   "actual_roll": 0.3712,
+   "predicted_roll": 0.3777,
+   "gap_vs_overall": 0.0271,
+   "gap_ci": 0.0548,
+   "auc": 0.6232,
+   "high_rate": 0.2441,
+   "tpr": 0.3423,
+   "fpr": 0.1862,
+   "tpr_ratio": 1.0076,
+   "fpr_ratio": 0.9778,
+   "flag": ""
+  },
+  {
+   "group": "region",
+   "value": "Scotland",
+   "loans": 416,
+   "actual_roll": 0.4135,
+   "predicted_roll": 0.3739,
+   "gap_vs_overall": -0.0189,
+   "gap_ci": 0.0473,
+   "auc": 0.5869,
+   "high_rate": 0.2332,
+   "tpr": 0.3023,
+   "fpr": 0.1844,
+   "tpr_ratio": 0.8898,
+   "fpr_ratio": 0.9686,
+   "flag": ""
+  },
+  {
+   "group": "region",
+   "value": "South East",
+   "loans": 635,
+   "actual_roll": 0.4189,
+   "predicted_roll": 0.3812,
+   "gap_vs_overall": -0.017,
+   "gap_ci": 0.0384,
+   "auc": 0.6264,
+   "high_rate": 0.2567,
+   "tpr": 0.3571,
+   "fpr": 0.1843,
+   "tpr_ratio": 1.0511,
+   "fpr_ratio": 0.9678,
+   "flag": ""
+  },
+  {
+   "group": "region",
+   "value": "South West",
+   "loans": 400,
+   "actual_roll": 0.3825,
+   "predicted_roll": 0.3816,
+   "gap_vs_overall": 0.0198,
+   "gap_ci": 0.0476,
+   "auc": 0.655,
+   "high_rate": 0.2575,
+   "tpr": 0.4052,
+   "fpr": 0.166,
+   "tpr_ratio": 1.1927,
+   "fpr_ratio": 0.8718,
+   "flag": ""
+  },
+  {
+   "group": "region",
+   "value": "Wales",
+   "loans": 271,
+   "actual_roll": 0.4133,
+   "predicted_roll": 0.3853,
+   "gap_vs_overall": -0.0073,
+   "gap_ci": 0.0586,
+   "auc": 0.6513,
+   "high_rate": 0.2657,
+   "tpr": 0.3839,
+   "fpr": 0.1824,
+   "tpr_ratio": 1.13,
+   "fpr_ratio": 0.9579,
+   "flag": ""
+  },
+  {
+   "group": "region",
+   "value": "West Midlands",
+   "loans": 468,
+   "actual_roll": 0.391,
+   "predicted_roll": 0.3867,
+   "gap_vs_overall": 0.0164,
+   "gap_ci": 0.0442,
+   "auc": 0.6108,
+   "high_rate": 0.2863,
+   "tpr": 0.3661,
+   "fpr": 0.2351,
+   "tpr_ratio": 1.0776,
+   "fpr_ratio": 1.2347,
+   "flag": ""
+  },
+  {
+   "group": "region",
+   "value": "Yorkshire and the Humber",
+   "loans": 477,
+   "actual_roll": 0.4235,
+   "predicted_roll": 0.3775,
+   "gap_vs_overall": -0.0253,
+   "gap_ci": 0.0443,
+   "auc": 0.5807,
+   "high_rate": 0.2453,
+   "tpr": 0.2822,
+   "fpr": 0.2182,
+   "tpr_ratio": 0.8305,
+   "fpr_ratio": 1.1459,
+   "flag": ""
+  },
+  {
+   "group": "employment_status",
+   "value": "Employed full-time",
+   "loans": 2220,
+   "actual_roll": 0.3721,
+   "predicted_roll": 0.3652,
+   "gap_vs_overall": 0.0138,
+   "gap_ci": 0.0201,
+   "auc": 0.6157,
+   "high_rate": 0.2086,
+   "tpr": 0.3027,
+   "fpr": 0.1528,
+   "tpr_ratio": 0.8908,
+   "fpr_ratio": 0.8025,
+   "flag": ""
+  },
+  {
+   "group": "employment_status",
+   "value": "Employed part-time",
+   "loans": 599,
+   "actual_roll": 0.3823,
+   "predicted_roll": 0.3737,
+   "gap_vs_overall": 0.0121,
+   "gap_ci": 0.0389,
+   "auc": 0.6127,
+   "high_rate": 0.227,
+   "tpr": 0.2969,
+   "fpr": 0.1838,
+   "tpr_ratio": 0.874,
+   "fpr_ratio": 0.9652,
+   "flag": ""
+  },
+  {
+   "group": "employment_status",
+   "value": "Gig / contract",
+   "loans": 951,
+   "actual_roll": 0.4395,
+   "predicted_roll": 0.4006,
+   "gap_vs_overall": -0.0183,
+   "gap_ci": 0.0315,
+   "auc": 0.6169,
+   "high_rate": 0.3249,
+   "tpr": 0.4139,
+   "fpr": 0.2552,
+   "tpr_ratio": 1.2181,
+   "fpr_ratio": 1.3401,
+   "flag": "more curers flagged"
+  },
+  {
+   "group": "employment_status",
+   "value": "Self-employed",
+   "loans": 1082,
+   "actual_roll": 0.4316,
+   "predicted_roll": 0.3889,
+   "gap_vs_overall": -0.022,
+   "gap_ci": 0.0295,
+   "auc": 0.5919,
+   "high_rate": 0.2819,
+   "tpr": 0.3448,
+   "fpr": 0.2341,
+   "tpr_ratio": 1.0147,
+   "fpr_ratio": 1.2297,
+   "flag": ""
+  },
+  {
+   "group": "employment_status",
+   "value": "Student",
+   "loans": 224,
+   "actual_roll": 0.4152,
+   "predicted_roll": 0.3913,
+   "gap_vs_overall": -0.0032,
+   "gap_ci": 0.0645,
+   "auc": 0.6165,
+   "high_rate": 0.2857,
+   "tpr": 0.3656,
+   "fpr": 0.229,
+   "tpr_ratio": 1.076,
+   "fpr_ratio": 1.2027,
+   "flag": ""
+  },
+  {
+   "group": "employment_status",
+   "value": "Unemployed",
+   "loans": 279,
+   "actual_roll": 0.3907,
+   "predicted_roll": 0.3788,
+   "gap_vs_overall": 0.0088,
+   "gap_ci": 0.0573,
+   "auc": 0.6678,
+   "high_rate": 0.2473,
+   "tpr": 0.4128,
+   "fpr": 0.1412,
+   "tpr_ratio": 1.2151,
+   "fpr_ratio": 0.7415,
+   "flag": ""
+  },
+  {
+   "group": "employment_status",
+   "value": "Unknown",
+   "loans": 92,
+   "actual_roll": 0.3587,
+   "predicted_roll": 0.3556,
+   "gap_vs_overall": 0.0175,
+   "gap_ci": 0.098,
+   "auc": 0.641,
+   "high_rate": 0.1739,
+   "tpr": 0.2424,
+   "fpr": 0.1356,
+   "tpr_ratio": 0.7135,
+   "fpr_ratio": 0.7121,
+   "flag": "fewer rollers flagged (small group)"
+  },
+  {
+   "group": "monthly_income_band",
+   "value": "Under \u00a31,000",
+   "loans": 1237,
+   "actual_roll": 0.4115,
+   "predicted_roll": 0.3811,
+   "gap_vs_overall": -0.0097,
+   "gap_ci": 0.0274,
+   "auc": 0.633,
+   "high_rate": 0.2546,
+   "tpr": 0.3556,
+   "fpr": 0.1841,
+   "tpr_ratio": 1.0466,
+   "fpr_ratio": 0.9667,
+   "flag": ""
+  },
+  {
+   "group": "monthly_income_band",
+   "value": "Unknown",
+   "loans": 252,
+   "actual_roll": 0.377,
+   "predicted_roll": 0.3729,
+   "gap_vs_overall": 0.0166,
+   "gap_ci": 0.0598,
+   "auc": 0.603,
+   "high_rate": 0.2698,
+   "tpr": 0.3368,
+   "fpr": 0.2293,
+   "tpr_ratio": 0.9914,
+   "fpr_ratio": 1.2043,
+   "flag": ""
+  },
+  {
+   "group": "monthly_income_band",
+   "value": "\u00a31,000 - \u00a31,999",
+   "loans": 1876,
+   "actual_roll": 0.3939,
+   "predicted_roll": 0.3726,
+   "gap_vs_overall": -0.0006,
+   "gap_ci": 0.0221,
+   "auc": 0.616,
+   "high_rate": 0.217,
+   "tpr": 0.3018,
+   "fpr": 0.1618,
+   "tpr_ratio": 0.8881,
+   "fpr_ratio": 0.8499,
+   "flag": ""
+  },
+  {
+   "group": "monthly_income_band",
+   "value": "\u00a32,000 - \u00a32,999",
+   "loans": 1428,
+   "actual_roll": 0.4167,
+   "predicted_roll": 0.3895,
+   "gap_vs_overall": -0.0066,
+   "gap_ci": 0.0256,
+   "auc": 0.6071,
+   "high_rate": 0.2941,
+   "tpr": 0.3714,
+   "fpr": 0.2389,
+   "tpr_ratio": 1.0932,
+   "fpr_ratio": 1.2547,
+   "flag": "more curers flagged"
+  },
+  {
+   "group": "monthly_income_band",
+   "value": "\u00a33,000 and over",
+   "loans": 654,
+   "actual_roll": 0.3624,
+   "predicted_roll": 0.3698,
+   "gap_vs_overall": 0.0281,
+   "gap_ci": 0.0368,
+   "auc": 0.6213,
+   "high_rate": 0.2324,
+   "tpr": 0.346,
+   "fpr": 0.1679,
+   "tpr_ratio": 1.0183,
+   "fpr_ratio": 0.8816,
+   "flag": ""
+  },
+  {
+   "group": "device_os",
+   "value": "Android",
+   "loans": 2779,
+   "actual_roll": 0.4045,
+   "predicted_roll": 0.3854,
+   "gap_vs_overall": 0.0016,
+   "gap_ci": 0.0182,
+   "auc": 0.6066,
+   "high_rate": 0.2706,
+   "tpr": 0.3585,
+   "fpr": 0.2109,
+   "tpr_ratio": 1.0552,
+   "fpr_ratio": 1.1075,
+   "flag": ""
+  },
+  {
+   "group": "device_os",
+   "value": "iOS",
+   "loans": 2668,
+   "actual_roll": 0.3939,
+   "predicted_roll": 0.3716,
+   "gap_vs_overall": -0.0017,
+   "gap_ci": 0.0185,
+   "auc": 0.6305,
+   "high_rate": 0.2286,
+   "tpr": 0.3197,
+   "fpr": 0.1694,
+   "tpr_ratio": 0.9409,
+   "fpr_ratio": 0.89,
+   "flag": ""
+  }
+ ],
+ "early_call": [
+  {
+   "risk_band": "All",
+   "loans": 6059,
+   "called_by_day3_effect": -0.3208,
+   "by3_low": -0.3669,
+   "by3_high": -0.2712,
+   "per_day_effect": 0.0303,
+   "per_day_low": 0.0256,
+   "per_day_high": 0.0343
+  },
+  {
+   "risk_band": "High",
+   "loans": 1541,
+   "called_by_day3_effect": -0.1971,
+   "by3_low": -0.2952,
+   "by3_high": -0.1,
+   "per_day_effect": 0.0184,
+   "per_day_low": 0.0094,
+   "per_day_high": 0.0275
+  },
+  {
+   "risk_band": "Medium",
+   "loans": 2159,
+   "called_by_day3_effect": -0.3458,
+   "by3_low": -0.4263,
+   "by3_high": -0.2824,
+   "per_day_effect": 0.0334,
+   "per_day_low": 0.0269,
+   "per_day_high": 0.0402
+  },
+  {
+   "risk_band": "Low",
+   "loans": 2359,
+   "called_by_day3_effect": -0.3554,
+   "by3_low": -0.4368,
+   "by3_high": -0.2775,
+   "per_day_effect": 0.0333,
+   "per_day_low": 0.0265,
+   "per_day_high": 0.0404
+  }
+ ],
+ "channels": [
+  {
+   "nudge": "Email",
+   "loans": 829,
+   "predicted_risk": 0.393,
+   "valid_phone": 0.8878,
+   "alpha_pos": 0.5025,
+   "roll_rate": 0.4162,
+   "opened": 0.2293,
+   "clicked": 0.1054,
+   "effect_vs_none": 0.0188,
+   "p_value": 0.3182
+  },
+  {
+   "nudge": "In-app push",
+   "loans": 837,
+   "predicted_risk": 0.3928,
+   "valid_phone": 0.8865,
+   "alpha_pos": 0.4987,
+   "roll_rate": 0.399,
+   "opened": 0.4333,
+   "clicked": 0.1925,
+   "effect_vs_none": 0.0016,
+   "p_value": 0.9297
+  },
+  {
+   "nudge": "",
+   "loans": 3762,
+   "predicted_risk": 0.3863,
+   "valid_phone": 0.8934,
+   "alpha_pos": 0.4995,
+   "roll_rate": 0.3974,
+   "opened": "",
+   "clicked": "",
+   "effect_vs_none": "",
+   "p_value": ""
+  },
+  {
+   "nudge": "WhatsApp",
+   "loans": 631,
+   "predicted_risk": 0.394,
+   "valid_phone": 0.8796,
+   "alpha_pos": 0.5021,
+   "roll_rate": 0.3328,
+   "opened": 0.7278,
+   "clicked": 0.3797,
+   "effect_vs_none": -0.0646,
+   "p_value": 0.0021
+  }
+ ],
+ "uplift": [
+  {
+   "scenario": "Low",
+   "lever": "A. Retry technical failures",
+   "rolls_avoided_per_year": 657.6,
+   "value_gbp_per_year": 396439.9
+  },
+  {
+   "scenario": "Low",
+   "lever": "B. Earlier first calls",
+   "rolls_avoided_per_year": 255.5,
+   "value_gbp_per_year": 154045.6
+  },
+  {
+   "scenario": "Low",
+   "lever": "C. WhatsApp on day 1",
+   "rolls_avoided_per_year": 120.9,
+   "value_gbp_per_year": 72871.5
+  },
+  {
+   "scenario": "Central",
+   "lever": "A. Retry technical failures",
+   "rolls_avoided_per_year": 876.8,
+   "value_gbp_per_year": 528586.5
+  },
+  {
+   "scenario": "Central",
+   "lever": "B. Earlier first calls",
+   "rolls_avoided_per_year": 511.1,
+   "value_gbp_per_year": 308091.1
+  },
+  {
+   "scenario": "Central",
+   "lever": "C. WhatsApp on day 1",
+   "rolls_avoided_per_year": 241.8,
+   "value_gbp_per_year": 145743.0
+  },
+  {
+   "scenario": "High",
+   "lever": "A. Retry technical failures",
+   "rolls_avoided_per_year": 1041.2,
+   "value_gbp_per_year": 627696.5
+  },
+  {
+   "scenario": "High",
+   "lever": "B. Earlier first calls",
+   "rolls_avoided_per_year": 613.3,
+   "value_gbp_per_year": 369709.3
+  },
+  {
+   "scenario": "High",
+   "lever": "C. WhatsApp on day 1",
+   "rolls_avoided_per_year": 362.6,
+   "value_gbp_per_year": 218614.5
+  }
+ ],
+ "strategy": [
+  {
+   "segment": "1. Technical failure",
+   "risk_band": "Any",
+   "first_action": "Automatic retry day 1 and day 3",
+   "channel": "In-app push + WhatsApp",
+   "timing": "Day 1, 08:00",
+   "message (first contact)": "Your payment did not go through because of a problem on our side. We will try again tomorrow; nothing for you to do.",
+   "follow-up": "Call only if both retries fail"
+  },
+  {
+   "segment": "2. No valid phone number",
+   "risk_band": "Any",
+   "first_action": "Ask for a new number",
+   "channel": "Email + in-app push",
+   "timing": "Day 1",
+   "message (first contact)": "We could not reach you about your payment. Please check your phone number in the app so we can help.",
+   "follow-up": "Agent call once a number is updated"
+  },
+  {
+   "segment": "3. High risk (funds or no payment)",
+   "risk_band": "High",
+   "first_action": "Supportive call from an experienced agent",
+   "channel": "Call + WhatsApp",
+   "timing": "Day 1-2, 17:00-20:00",
+   "message (first contact)": "We noticed your payment was missed. Is everything OK? We can set up a payment plan that fits your budget.",
+   "follow-up": "Affordability check, payment plan, free debt advice signposting (MoneyHelper)"
+  },
+  {
+   "segment": "4. Medium risk",
+   "risk_band": "Medium",
+   "first_action": "Early reminder call",
+   "channel": "WhatsApp day 1, then call",
+   "timing": "Call by day 2, 17:00-20:00",
+   "message (first contact)": "A quick reminder that your payment is overdue. You can pay in the app, or tell us if a different date suits you.",
+   "follow-up": "Offer to move the date to payday if it is near"
+  },
+  {
+   "segment": "5. Low risk",
+   "risk_band": "Low",
+   "first_action": "Light-touch reminder",
+   "channel": "WhatsApp day 1, call if unpaid",
+   "timing": "Call by day 3, 17:00-20:00",
+   "message (first contact)": "Just a reminder that your payment is overdue. Tap here to pay or choose a new date.",
+   "follow-up": "Most pay after one reminder"
+  }
+ ],
+ "plan_summary": [
+  {
+   "agent_queue": "Agent call",
+   "segment": "3. High risk (funds or no payment)",
+   "loans": 54,
+   "amount_due": 50380.75,
+   "avg_risk": 0.473
+  },
+  {
+   "agent_queue": "Agent call",
+   "segment": "4. Medium risk",
+   "loans": 134,
+   "amount_due": 85393.4,
+   "avg_risk": 0.396
+  },
+  {
+   "agent_queue": "Agent call",
+   "segment": "5. Low risk",
+   "loans": 45,
+   "amount_due": 23048.45,
+   "avg_risk": 0.315
+  },
+  {
+   "agent_queue": "Automated / digital first",
+   "segment": "1. Technical failure",
+   "loans": 81,
+   "amount_due": 44091.55,
+   "avg_risk": 0.308
+  },
+  {
+   "agent_queue": "Automated / digital first",
+   "segment": "2. No valid phone number",
+   "loans": 46,
+   "amount_due": 31879.7,
+   "avg_risk": 0.646
+  }
+ ],
+ "alphabet": [
+  {
+   "ini": "A",
+   "loans": 375,
+   "roll_rate": 0.2773,
+   "first_call": 2.0,
+   "pred": 0.3906
+  },
+  {
+   "ini": "B",
+   "loans": 593,
+   "roll_rate": 0.2664,
+   "first_call": 3.0,
+   "pred": 0.3784
+  },
+  {
+   "ini": "C",
+   "loans": 396,
+   "roll_rate": 0.2828,
+   "first_call": 3.0,
+   "pred": 0.3815
+  },
+  {
+   "ini": "D",
+   "loans": 175,
+   "roll_rate": 0.3257,
+   "first_call": 3.0,
+   "pred": 0.38
+  },
+  {
+   "ini": "E",
+   "loans": 115,
+   "roll_rate": 0.3826,
+   "first_call": 4.0,
+   "pred": 0.39
+  },
+  {
+   "ini": "F",
+   "loans": 241,
+   "roll_rate": 0.39,
+   "first_call": 4.0,
+   "pred": 0.3923
+  },
+  {
+   "ini": "G",
+   "loans": 403,
+   "roll_rate": 0.3226,
+   "first_call": 5.0,
+   "pred": 0.3733
+  },
+  {
+   "ini": "H",
+   "loans": 366,
+   "roll_rate": 0.3661,
+   "first_call": 5.0,
+   "pred": 0.4
+  },
+  {
+   "ini": "I",
+   "loans": 78,
+   "roll_rate": 0.4103,
+   "first_call": 6.0,
+   "pred": 0.3715
+  },
+  {
+   "ini": "J",
+   "loans": 227,
+   "roll_rate": 0.4141,
+   "first_call": 6.0,
+   "pred": 0.4239
+  },
+  {
+   "ini": "K",
+   "loans": 232,
+   "roll_rate": 0.3319,
+   "first_call": 6.0,
+   "pred": 0.3767
+  },
+  {
+   "ini": "L",
+   "loans": 170,
+   "roll_rate": 0.4118,
+   "first_call": 6.0,
+   "pred": 0.3913
+  },
+  {
+   "ini": "M",
+   "loans": 392,
+   "roll_rate": 0.4311,
+   "first_call": 7.0,
+   "pred": 0.3978
+  },
+  {
+   "ini": "N",
+   "loans": 179,
+   "roll_rate": 0.4358,
+   "first_call": 7.0,
+   "pred": 0.392
+  },
+  {
+   "ini": "O",
+   "loans": 117,
+   "roll_rate": 0.4444,
+   "first_call": 8.0,
+   "pred": 0.3974
+  },
+  {
+   "ini": "P",
+   "loans": 364,
+   "roll_rate": 0.4203,
+   "first_call": 8.0,
+   "pred": 0.3858
+  },
+  {
+   "ini": "Q",
+   "loans": 60,
+   "roll_rate": 0.5,
+   "first_call": 8.0,
+   "pred": 0.3947
+  },
+  {
+   "ini": "R",
+   "loans": 351,
+   "roll_rate": 0.453,
+   "first_call": 9.0,
+   "pred": 0.3966
+  },
+  {
+   "ini": "S",
+   "loans": 359,
+   "roll_rate": 0.507,
+   "first_call": 9.0,
+   "pred": 0.3863
+  },
+  {
+   "ini": "T",
+   "loans": 184,
+   "roll_rate": 0.5761,
+   "first_call": 10.0,
+   "pred": 0.3914
+  },
+  {
+   "ini": "U",
+   "loans": 78,
+   "roll_rate": 0.5128,
+   "first_call": 10.0,
+   "pred": 0.3831
+  },
+  {
+   "ini": "V",
+   "loans": 74,
+   "roll_rate": 0.6081,
+   "first_call": 10.0,
+   "pred": 0.4177
+  },
+  {
+   "ini": "W",
+   "loans": 348,
+   "roll_rate": 0.5287,
+   "first_call": 11.0,
+   "pred": 0.3912
+  },
+  {
+   "ini": "Y",
+   "loans": 76,
+   "roll_rate": 0.3684,
+   "first_call": 12.0,
+   "pred": 0.3704
+  },
+  {
+   "ini": "Z",
+   "loans": 80,
+   "roll_rate": 0.5375,
+   "first_call": 12.0,
+   "pred": 0.3834
+  }
+ ],
+ "alphabet_thirds": [
+  {
+   "third": "A-G",
+   "loans": 2008,
+   "pred": 0.383,
+   "first_call": 3.0,
+   "roll_rate": 0.3023
+  },
+  {
+   "third": "H-O",
+   "loans": 2026,
+   "pred": 0.3935,
+   "first_call": 6.0,
+   "roll_rate": 0.3885
+  },
+  {
+   "third": "P-Z",
+   "loans": 2025,
+   "pred": 0.3902,
+   "first_call": 10.0,
+   "roll_rate": 0.4889
+  }
+ ],
+ "reach_by_hour": [
+  {
+   "hour": 9,
+   "reached": 0.2665
+  },
+  {
+   "hour": 10,
+   "reached": 0.3
+  },
+  {
+   "hour": 11,
+   "reached": 0.3382
+  },
+  {
+   "hour": 12,
+   "reached": 0.3566
+  },
+  {
+   "hour": 13,
+   "reached": 0.378
+  },
+  {
+   "hour": 14,
+   "reached": 0.3746
+  },
+  {
+   "hour": 15,
+   "reached": 0.36
+  },
+  {
+   "hour": 16,
+   "reached": 0.385
+  },
+  {
+   "hour": 17,
+   "reached": 0.471
+  },
+  {
+   "hour": 18,
+   "reached": 0.4634
+  },
+  {
+   "hour": 19,
+   "reached": 0.4581
+  }
+ ],
+ "counts": {
+  "loans": 42000,
+  "customers": 18360,
+  "late_loans": 6719,
+  "labelled": 6059,
+  "calls": 18154,
+  "snapshot": "2026-11-04",
+  "open_overdue_plan": 360
+ }
+}

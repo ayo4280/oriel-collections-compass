@@ -1,0 +1,201 @@
+loan_id,roll_score,risk_band,reasons_risk_up,main_reason_risk_down
+L1000334,0.4126378587030502,Medium,No payment was attempted on the due date | One of the customer's first loans,Reminders were delivered
+L1000368,0.37326380759506267,Medium,Due date falls in the week before payday | No payment was attempted on the due date,Good credit score at application
+L1000246,0.29957731430327017,Low,Payment failed: not enough funds | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1000021,0.36984247966433514,Medium,Due date falls in the week before payday | No payment was attempted on the due date,Checked the repayment screen before the due date
+L1000322,0.39251736690557965,Medium,No payment was attempted on the due date | Repays by in-app card payment,Good credit score at application
+L1000565,0.24406275490011425,Low,Payment failed: not enough funds | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1000619,0.4297702125626193,Medium,Low credit score at application | No payment was attempted on the due date,Valid phone number on file
+L1000370,0.3445625680632006,Low,Low credit score at application | Payment failed: not enough funds | One of the customer's first loans,Payment collected through processor PROC_A
+L1000639,0.5284291335119219,High,No valid phone number on file | Reminders failed: invalid number | Payment failed: not enough funds,Payment collected through processor PROC_A
+L1000106,0.331941577355381,Low,Payment failed: not enough funds | One of the customer's first loans | Low credit score at application,Payment collected through processor PROC_A
+L1000110,0.3111024073840948,Low,Payment failed: not enough funds | One of the customer's first loans | Low credit score at application,Payment collected through processor PROC_A
+L1000202,0.36451900328630243,Medium,No payment was attempted on the due date | One of the customer's first loans,Reminders were delivered
+L1000208,0.24685210384729833,Low,Payment failed: not enough funds | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1000192,0.4065400493400428,Medium,No payment was attempted on the due date | One of the customer's first loans,Reminders were delivered
+L1000230,0.5082803618449896,High,Low credit score at application | No payment was attempted on the due date,Reminders were delivered
+L1000559,0.36034655093828716,Medium,Payment failed: not enough funds | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1000232,0.4387952454720038,High,Low credit score at application | No payment was attempted on the due date,Long-standing repeat customer
+L1000251,0.2889538246670196,Low,One of the customer's first loans | Reminders before the due date were not delivered | Missed payments with other lenders,Payment collected through processor PROC_A
+L1000338,0.7222453001907473,High,No valid phone number on file | Reminders failed: invalid number | No payment was attempted on the due date,Reminders were delivered
+L1000626,0.48165418841229735,High,No valid phone number on file | Reminders failed: invalid number | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1000276,0.30620690518248234,Low,Payment failed: not enough funds | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1000313,0.3816056449353155,Medium,No payment was attempted on the due date | One of the customer's first loans,Reminders were delivered
+L1000321,0.43634269228605027,Medium,Low credit score at application | No payment was attempted on the due date,Reminders were delivered
+L1000386,0.2548531786224593,Low,Payment failed: not enough funds | Reminders before the due date were not delivered | Reminders blocked by the mobile network,Payment collected through processor PROC_A
+L1000653,0.24534710234647775,Low,Payment failed: not enough funds | Reminders before the due date were not delivered | Reminders blocked by the mobile network,Payment collected through processor PROC_A
+L1000342,0.4238590744778145,Medium,Large amount due | No payment was attempted on the due date,Checked the repayment screen before the due date
+L1000426,0.3920139512253625,Medium,No payment was attempted on the due date | Reminders before the due date were not delivered,Valid phone number on file
+L1000990,0.3563615464424604,Medium,No payment was attempted on the due date | Low credit score at application,Long-standing repeat customer
+L1000387,0.33560715068330643,Low,Payment failed: not enough funds | Reminders before the due date were not delivered | Low credit score at application,Payment collected through processor PROC_A
+L1000391,0.23534392726387005,Low,Payment failed: not enough funds | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1000436,0.6520134556433759,High,No valid phone number on file | Reminders failed: invalid number | No payment was attempted on the due date,Long-standing repeat customer
+L1000456,0.5798813794322865,High,No valid phone number on file | Reminders failed: invalid number | Payment failed: not enough funds,Payment collected through processor PROC_A
+L1001047,0.3010174809702519,Low,Payment failed: not enough funds | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1000420,0.35819439408916687,Medium,Low credit score at application | Payment failed: not enough funds | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1000473,0.6627675035360211,High,No valid phone number on file | Reminders failed: invalid number | No payment was attempted on the due date,Good credit score at application
+L1000485,0.25424438616445294,Low,Low credit score at application | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1000498,0.5373602603215539,High,Low credit score at application | No payment was attempted on the due date,Reminders were delivered
+L1000502,0.3164970615268544,Low,Low credit score at application | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1000549,0.4478647543178355,High,No payment was attempted on the due date | Reminders before the due date were not delivered,Valid phone number on file
+L1000555,0.2842325809571076,Low,Payment failed: not enough funds | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1000567,0.4041152529470607,Medium,Low credit score at application | No payment was attempted on the due date,Reminders were delivered
+L1000533,0.5146711003433193,High,No valid phone number on file | Reminders failed: invalid number | Payment failed: not enough funds,Payment collected through processor PROC_A
+L1000610,0.30088926324625187,Low,Due date falls in the week before payday | Payment failed: not enough funds | One of the customer's first loans,Payment collected through processor PROC_A
+L1000550,0.27693880967016093,Low,Payment failed: not enough funds | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1000579,0.6320904256047813,High,No valid phone number on file | Reminders failed: invalid number | No payment was attempted on the due date,Reminders were delivered
+L1000586,0.35630461854212936,Medium,Low credit score at application | Payment failed: not enough funds | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1000670,0.27259972886610695,Low,Payment failed: not enough funds | Large amount due | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1000665,0.32296337925566837,Low,Low credit score at application | Payment failed: not enough funds | Large amount due,Payment collected through processor PROC_A
+L1000688,0.36121383522536704,Medium,No payment was attempted on the due date | Repays by in-app card payment,Reminders were delivered
+L1000803,0.4189855092306274,Medium,Low credit score at application | Payment failed: not enough funds | One of the customer's first loans,Payment collected through processor PROC_A
+L1001402,0.5640382141965535,High,No valid phone number on file | Reminders failed: invalid number | Payment failed: not enough funds,Payment collected through processor PROC_A
+L1000724,0.4341739775400841,Medium,Low credit score at application | No payment was attempted on the due date,Valid phone number on file
+L1000825,0.3434048213946498,Low,Low credit score at application | Due date falls in the week before payday | Payment failed: not enough funds,Payment collected through processor PROC_A
+L1001126,0.3900144955685272,Medium,Payment failed: not enough funds | One of the customer's first loans | Large amount due,Payment collected through processor PROC_A
+L1001457,0.32915512981050443,Low,Payment failed: not enough funds | Reminders before the due date were not delivered | Large amount due,Payment collected through processor PROC_A
+L1001479,0.3461373864457135,Low,Due date falls in the week before payday | Large amount due | Payment failed: not enough funds,Payment collected through processor PROC_A
+L1000761,0.22282233888052938,Low,Due date falls in the week before payday | Reminders before the due date were not delivered | Missed payments with other lenders,Payment collected through processor PROC_A
+L1000771,0.4520254819887317,High,Low credit score at application | No payment was attempted on the due date,Reminders were delivered
+L1000876,0.3099479119904488,Low,Payment failed: not enough funds | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1000934,0.355036940536293,Medium,Low credit score at application | Payment failed: not enough funds | Large amount due,Payment collected through processor PROC_A
+L1000953,0.3869234723460371,Medium,No payment was attempted on the due date | One of the customer's first loans,Reminders were delivered
+L1001276,0.39036904406820055,Medium,No payment was attempted on the due date | One of the customer's first loans,Checked the repayment screen before the due date
+L1000918,0.4477658040977982,High,Low credit score at application | No payment was attempted on the due date,Reminders were delivered
+L1000922,0.21725978915371794,Low,One of the customer's first loans | Reminders before the due date were not delivered | Reminders blocked by the mobile network,Payment collected through processor PROC_A
+L1001316,0.2839747544828301,Low,Due date falls in the week before payday | Payment failed: not enough funds | One of the customer's first loans,Payment collected through processor PROC_A
+L1000337,0.4704953677356813,High,No payment was attempted on the due date | Reminders before the due date were not delivered,Valid phone number on file
+L1001039,0.3346958323143794,Low,Low credit score at application | Due date falls in the week before payday | Payment failed: not enough funds,Payment collected through processor PROC_A
+L1001716,0.30554205441667276,Low,Payment failed: not enough funds | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1000978,0.6543653962893794,High,No valid phone number on file | Reminders failed: invalid number | Low credit score at application,Reminders were delivered
+L1000982,0.3948834177823021,Medium,No payment was attempted on the due date | Repays by in-app card payment,Reminders were delivered
+L1001002,0.2661249828585652,Low,One of the customer's first loans | Reminders before the due date were not delivered | Low credit score at application,Payment collected through processor PROC_A
+L1001005,0.42393827510790477,Medium,Due date falls in the week before payday | No payment was attempted on the due date,Valid phone number on file
+L1001429,0.2652037091010137,Low,Due date falls in the week before payday | Reminders before the due date were not delivered | Reminders blocked by the mobile network,Payment collected through processor PROC_A
+L1001036,0.37510618867254414,Medium,Low credit score at application | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1001082,0.3988840808915233,Medium,Due date falls in the week before payday | No payment was attempted on the due date,Reminders were delivered
+L1001168,0.2879596229153917,Low,Payment failed: not enough funds | Reminders before the due date were not delivered | Reminders blocked by the mobile network,Payment collected through processor PROC_A
+L1001858,0.33609450643774985,Low,Payment failed: not enough funds | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1001904,0.664669425507238,High,No valid phone number on file | Reminders failed: invalid number | No payment was attempted on the due date,Reminders were delivered
+L1001116,0.26834900550307095,Low,Low credit score at application | Payment failed: not enough funds | One of the customer's first loans,Payment collected through processor PROC_A
+L1001119,0.364668167820949,Medium,Due date falls in the week before payday | No payment was attempted on the due date,Checked the repayment screen before the due date
+L1001135,0.4311219643095304,Medium,Due date falls in the week before payday | No payment was attempted on the due date,Valid phone number on file
+L1001590,0.42044865429157025,Medium,No payment was attempted on the due date | County court judgment on credit file,Long-standing repeat customer
+L1001169,0.22440802146872704,Low,Payment failed: not enough funds | Reminders before the due date were not delivered | Reminders blocked by the mobile network,Payment collected through processor PROC_A
+L1001257,0.464943939406887,High,Due date falls in the week before payday | No payment was attempted on the due date,Reminders were delivered
+L1001279,0.3539380557003078,Medium,No payment was attempted on the due date | Low credit score at application,Reminders were delivered
+L1001983,0.26729421134609976,Low,Low credit score at application | Reminders before the due date were not delivered | Reminders blocked by the mobile network,Payment collected through processor PROC_A
+L1001298,0.30713012670254247,Low,Payment failed: not enough funds | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1000605,0.28428531909054683,Low,Payment failed: not enough funds | Reminders before the due date were not delivered | One of the customer's first loans,Payment collected through processor PROC_A
+L1001240,0.22603832353644848,Low,Payment failed: not enough funds | Reminders before the due date were not delivered | Missed payments with other lenders,Payment collected through processor PROC_A
+L1001393,0.43387822810571564,Medium,Low credit score at application | Due date falls in the week before payday | No payment was attempted on the due date,Checked the repayment screen before the due date
+L1001309,0.4443589705172833,High,No payment was attempted on the due date | Reminders before the due date were not delivered,Valid phone number on file
+L1001436,0.3581931860344389,Medium,Low credit score at application | Payment failed: not enough funds | County court judgment on credit file,Payment collected through processor PROC_A
+L1001779,0.5961750075063796,High,No valid phone number on file | Reminders failed: invalid number | Payment failed: not enough funds,Payment collected through processor PROC_A
+L1002155,0.43050520747984816,Medium,No payment was attempted on the due date | One of the customer's first loans,Reminders were delivered
+L1002175,0.4660551494637847,High,No payment was attempted on the due date | Reminders before the due date were not delivered,Valid phone number on file
+L1000691,0.5186496589515804,High,No valid phone number on file | Reminders failed: invalid number | Payment failed: not enough funds,Payment collected through processor PROC_A
+L1001339,0.2764524149006978,Low,One of the customer's first loans | Low credit score at application | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1001347,0.481396264214334,High,No payment was attempted on the due date | Low credit score at application,Reminders were delivered
+L1001373,0.4461366820707064,High,No payment was attempted on the due date | One of the customer's first loans,Reminders were delivered
+L1001386,0.28230945270051416,Low,Payment failed: not enough funds | One of the customer's first loans | Large amount due,Payment collected through processor PROC_A
+L1001454,0.45222170651695437,High,No payment was attempted on the due date | Repays by in-app card payment,Reminders were delivered
+L1000112,0.3907862714779099,Medium,No payment was attempted on the due date | One of the customer's first loans,Reminders were delivered
+L1001412,0.46705421007246334,High,No valid phone number on file | Reminders failed: invalid number | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1000184,0.4577461904040691,High,Low credit score at application | No payment was attempted on the due date,Reminders were delivered
+L1000759,0.44824779392928804,High,Large amount due | No payment was attempted on the due date,Good credit score at application
+L1000767,0.43502084700970767,Medium,No payment was attempted on the due date | Low credit score at application,Long-standing repeat customer
+L1001581,0.6540586949367502,High,No valid phone number on file | Reminders failed: invalid number | No payment was attempted on the due date,Good credit score at application
+L1002313,0.5346445049546675,High,No valid phone number on file | Reminders failed: invalid number | Payment failed: not enough funds,Payment collected through processor PROC_A
+L1000200,0.5722837844605573,High,No valid phone number on file | Reminders failed: invalid number | Low credit score at application,Payment collected through processor PROC_A
+L1000817,0.3857820096659502,Medium,No payment was attempted on the due date | One of the customer's first loans,Reminders were delivered
+L1001501,0.3963726616097091,Medium,No payment was attempted on the due date | One of the customer's first loans,Checked the repayment screen before the due date
+L1001510,0.3336176538345632,Low,Low credit score at application | Payment failed: not enough funds | One of the customer's first loans,Payment collected through processor PROC_A
+L1001625,0.3360439116128403,Low,Payment failed: not enough funds | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1001563,0.3321530844089572,Low,Low credit score at application | Payment failed: not enough funds | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1000891,0.4341810279062441,Medium,No payment was attempted on the due date | One of the customer's first loans,Reminders were delivered
+L1001661,0.4219253256001362,Medium,No payment was attempted on the due date | Reminders before the due date were not delivered,Valid phone number on file
+L1001748,0.369402937221462,Medium,No payment was attempted on the due date | Repays by bank transfer,Reminders were delivered
+L1000326,0.3932179700830783,Medium,No payment was attempted on the due date | Repays by in-app card payment,Long-standing repeat customer
+L1000336,0.6628140635698626,High,No valid phone number on file | Reminders failed: invalid number | No payment was attempted on the due date,Checked the repayment screen before the due date
+L1000925,0.28535026976446365,Low,Due date falls in the week before payday | One of the customer's first loans | Large amount due,Payment collected through processor PROC_A
+L1001774,0.3897097851626309,Medium,No payment was attempted on the due date | Repays by in-app card payment,Reminders were delivered
+L1002541,0.6581816256802394,High,No valid phone number on file | Reminders failed: invalid number | No payment was attempted on the due date,Reminders were delivered
+L1002549,0.5136877526919713,High,No valid phone number on file | Reminders failed: invalid number | Payment failed: not enough funds,Payment collected through processor PROC_A
+L1000380,0.2959570574373611,Low,Due date falls in the week before payday | One of the customer's first loans | Large amount due,Payment collected through processor PROC_A
+L1000395,0.43301006415658666,Medium,No payment was attempted on the due date | One of the customer's first loans,Reminders were delivered
+L1001820,0.339167678409293,Low,Payment failed: not enough funds | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1001837,0.3318682535483337,Low,Low credit score at application | Payment failed: not enough funds | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1002580,0.3455994449832611,Low,Payment failed: not enough funds | Large amount due | One of the customer's first loans,Payment collected through processor PROC_A
+L1001022,0.3560196773555526,Medium,Low credit score at application | Payment failed: not enough funds | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1001908,0.3062816466383117,Low,Low credit score at application | Reminders before the due date were not delivered | One of the customer's first loans,Payment collected through processor PROC_A
+L1002644,0.30531122903781727,Low,Payment failed: not enough funds | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1001951,0.6486090090761569,High,No valid phone number on file | Reminders failed: invalid number | No payment was attempted on the due date,Good credit score at application
+L1000474,0.3688778301326518,Medium,Low credit score at application | Payment failed: not enough funds | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1000477,0.22151469891312123,Low,Reminders before the due date were not delivered | Large amount due | Reminders blocked by the mobile network,Payment collected through processor PROC_A
+L1001896,0.36066245748086817,Medium,Large amount due | No payment was attempted on the due date,Checked the repayment screen before the due date
+L1001992,0.4181129159238695,Medium,No payment was attempted on the due date | One of the customer's first loans,Reminders were delivered
+L1002018,0.31589878290718754,Low,County court judgment on credit file | Low credit score at application | One of the customer's first loans,Payment collected through processor PROC_A
+L1002389,0.2940452572797908,Low,Payment failed: not enough funds | One of the customer's first loans | Low credit score at application,Payment collected through processor PROC_A
+L1002722,0.2839631269923789,Low,Low credit score at application | Large amount due | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1000535,0.236750307353802,Low,Reminders before the due date were not delivered | Reminders blocked by the mobile network,Payment collected through processor PROC_A
+L1001956,0.43166180988424924,Medium,No payment was attempted on the due date | Reminders before the due date were not delivered,Valid phone number on file
+L1002835,0.2930812329597976,Low,One of the customer's first loans | Reminders before the due date were not delivered | Reminders blocked by the mobile network,Payment collected through processor PROC_A
+L1000554,0.6227091819668803,High,No valid phone number on file | Reminders failed: invalid number | No payment was attempted on the due date,Checked the repayment screen before the due date
+L1002006,0.2856027365150495,Low,Payment failed: not enough funds | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1002147,0.2958846215566932,Low,Payment failed: not enough funds | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1002511,0.25320060429547575,Low,Payment failed: not enough funds | Reminders before the due date were not delivered | Low credit score at application,Payment collected through processor PROC_A
+L1001236,0.30684142337181336,Low,Payment failed: not enough funds | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1002165,0.38644421170659204,Medium,No payment was attempted on the due date | Large amount due,Reminders were delivered
+L1002919,0.38629917292931143,Medium,No payment was attempted on the due date | Reminders before the due date were not delivered,Valid phone number on file
+L1002091,0.4183422522880246,Medium,No payment was attempted on the due date | Low credit score at application,Reminders were delivered
+L1002099,0.28387477964284996,Low,Low credit score at application | County court judgment on credit file | Large amount due,Payment collected through processor PROC_A
+L1002113,0.2497767569527653,Low,Low credit score at application | Reminders before the due date were not delivered | Missed payments with other lenders,Payment collected through processor PROC_A
+L1002132,0.3457562458312879,Low,Low credit score at application | Payment failed: not enough funds | Large amount due,Payment collected through processor PROC_A
+L1002217,0.2780915891261425,Low,Reminders before the due date were not delivered | Missed payments with other lenders | Reminders blocked by the mobile network,Payment collected through processor PROC_A
+L1000679,0.3341294892970707,Low,Large amount due | Payment failed: not enough funds | Large loan,Payment collected through processor PROC_A
+L1000706,0.3061848809380272,Low,Due date falls in the week before payday | Payment failed: not enough funds | One of the customer's first loans,Payment collected through processor PROC_A
+L1001383,0.19159097545311835,Low,One of the customer's first loans | Reminders before the due date were not delivered | Missed payments with other lenders,Payment collected through processor PROC_A
+L1002191,0.327522064666615,Low,Low credit score at application | Due date falls in the week before payday | Payment failed: not enough funds,Payment collected through processor PROC_A
+L1000714,0.2875763217687345,Low,Due date falls in the week before payday | Payment failed: not enough funds | One of the customer's first loans,Payment collected through processor PROC_A
+L1002208,0.45189646092220276,High,Due date falls in the week before payday | No payment was attempted on the due date,Reminders were delivered
+L1002210,0.4037561359467041,Medium,No payment was attempted on the due date | Low credit score at application,Reminders were delivered
+L1002213,0.6040408365585342,High,No valid phone number on file | Reminders failed: invalid number | Payment failed: not enough funds,Payment collected through processor PROC_A
+L1002252,0.31361207914246525,Low,Payment failed: not enough funds | One of the customer's first loans | Large amount due,Payment collected through processor PROC_A
+L1002314,0.45237980886151,High,Low credit score at application | No payment was attempted on the due date,Reminders were delivered
+L1002328,0.4016671248357917,Medium,No payment was attempted on the due date | Repays by in-app card payment,Reminders were delivered
+L1002349,0.4637789366401849,High,No payment was attempted on the due date | Low credit score at application,Reminders were delivered
+L1003133,0.26802739057860125,Low,Payment failed: not enough funds | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1003145,0.3015725996210413,Low,Payment failed: not enough funds | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1000798,0.2693010405244664,Low,Due date falls in the week before payday | Payment failed: not enough funds | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1001494,0.4526978729267748,High,No payment was attempted on the due date | One of the customer's first loans,Reminders were delivered
+L1002268,0.32065736592562155,Low,Payment failed: not enough funds | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1003249,0.23601962329267362,Low,Reminders before the due date were not delivered | Reminders blocked by the mobile network,Payment collected through processor PROC_A
+L1001531,0.35739662801385064,Medium,Payment failed: not enough funds | Low credit score at application | Large amount due,Payment collected through processor PROC_A
+L1002306,0.2863842056758824,Low,Payment failed: not enough funds | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1002449,0.49211248945923014,High,No valid phone number on file | Reminders failed: invalid number | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1002403,0.3161508247715771,Low,Payment failed: not enough funds | Low credit score at application | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1002484,0.5332728518486011,High,No valid phone number on file | Reminders failed: invalid number | Due date falls in the week before payday,Payment collected through processor PROC_A
+L1002488,0.2650734269814058,Low,Payment failed: not enough funds | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1002415,0.6553611765649192,High,No valid phone number on file | Reminders failed: invalid number | No payment was attempted on the due date,Reminders were delivered
+L1002455,0.2732302228849651,Low,Payment failed: not enough funds | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1002944,0.6371119616369944,High,No valid phone number on file | Reminders failed: invalid number | No payment was attempted on the due date,Long-standing repeat customer
+L1003494,0.29056634047708413,Low,Payment failed: not enough funds | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1000962,0.7019711026386013,High,No valid phone number on file | Reminders failed: invalid number | No payment was attempted on the due date,Reminders were delivered
+L1001673,0.435015567879742,Medium,Due date falls in the week before payday | No payment was attempted on the due date,Reminders were delivered
+L1001687,0.410220432667724,Medium,No payment was attempted on the due date | One of the customer's first loans,Good credit score at application
+L1002478,0.4267935398739283,Medium,Low credit score at application | Due date falls in the week before payday | No payment was attempted on the due date,Reminders were delivered
+L1002509,0.3109203481411739,Low,Due date falls in the week before payday | Payment failed: not enough funds | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1002560,0.31131450222379564,Low,Payment failed: not enough funds | Reminders before the due date were not delivered | Reminders blocked by the mobile network,Payment collected through processor PROC_A
+L1003030,0.3345542647882374,Low,Payment failed: not enough funds | County court judgment on credit file | Large amount due,Payment collected through processor PROC_A
+L1003565,0.42535037261303404,Medium,No payment was attempted on the due date | Low credit score at application,Reminders were delivered
+L1001730,0.6929206010508265,High,No valid phone number on file | Reminders failed: invalid number | Due date falls in the week before payday,Reminders were delivered
+L1001750,0.31634343688964284,Low,Low credit score at application | Payment failed: not enough funds | Large amount due,Payment collected through processor PROC_A
+L1002539,0.2677946827315299,Low,One of the customer's first loans | Low credit score at application | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1002624,0.6866589055903233,High,No valid phone number on file | Reminders failed: invalid number | Due date falls in the week before payday,Reminders were delivered
+L1003116,0.4143370373400038,Medium,Due date falls in the week before payday | No payment was attempted on the due date,Reminders were delivered
+L1002583,0.556265645156889,High,No valid phone number on file | No payment was attempted on the due date,Good credit score at application
+L1002588,0.3148376968803066,Low,One of the customer's first loans | Reminders before the due date were not delivered | Missed payments with other lenders,Payment collected through processor PROC_A
+L1002611,0.308753458817503,Low,Payment failed: not enough funds | One of the customer's first loans | Reminders before the due date were not delivered,Payment collected through processor PROC_A
+L1002701,0.2755060541805766,Low,Low credit score at application | Due date falls in the week before payday | County court judgment on credit file,Payment collected through processor PROC_A
+L1002718,0.6974965153709061,High,No valid phone number on file | Reminders failed: invalid number | No payment was attempted on the due date,Reminders were delivered
