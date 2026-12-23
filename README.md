@@ -1,7 +1,7 @@
 # Oriel Credit: Collections Compass
 
 **Why repayment fell at a UK short-term lender, which late loans will default, and who to contact, how and when.**
-Data Scientist track of a cross-functional collections project (Amdari internship).
+Data Scientist track of a cross-functional collections project (Amdari consulting engagement).
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue) ![BigQuery](https://img.shields.io/badge/BigQuery-sandbox-4285F4) ![scikit-learn](https://img.shields.io/badge/scikit--learn-logistic%20regression-orange) ![statsmodels](https://img.shields.io/badge/statsmodels-IV%20%26%20tests-informational)
 
@@ -213,4 +213,4 @@ oriel-collections-compass/
   - add the outcomes of the new contact strategy to the training data, so the model learns how customers respond to treatment (uplift modelling).
 
 ---
-*Ayodele Sodiya · Amdari internship project · Data Scientist track*
+*Ayodele Sodiya · Amdari consulting project · Data Scientist track*
